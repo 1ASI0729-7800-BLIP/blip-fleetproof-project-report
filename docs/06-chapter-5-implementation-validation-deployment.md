@@ -1340,6 +1340,48 @@ La principal lección del sprint es que cada bounded context debe conservar la m
 
 La trazabilidad individual de commits y Pull Requests recuperada para los cinco integrantes se encuentra en el [Anexo G](09-annexes.md#anexo-g-subsanación-documental-y-evidencia-github-de-av2). Las revisiones consultadas se distinguen de los merges y de los resultados funcionales.
 
+##### Evidencia visual de Pull Requests y aportes individuales
+
+Las siguientes capturas se obtuvieron directamente de los repositorios de GitHub el 29 de noviembre de 2026. Registran PR y commits históricos de AV2. Cada imagen conserva la información visible de autoría, rama y estado de integración.
+
+[![Pull Requests de los capítulos del informe integrados en GitHub](assets/chapter-5/sprint-3/github-prs-informe-av2.jpg)](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pulls?q=is%3Apr+is%3Amerged)
+
+**Figura 5.33.** Listado de Pull Requests integrados del informe. Se observan los PR #34–#38 correspondientes a las correcciones de los capítulos I–V de AV2.
+
+Fuente — [GitHub, registro del PR](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pulls?q=is%3Apr+is%3Amerged). Captura del 29/11/2026.
+
+[![Commits de Sebastian en el PR 8 del frontend](assets/chapter-5/sprint-3/github-pr8-sebastian.jpg)](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/8/commits)
+
+**Figura 5.34.** PR #8 del frontend, con estado Merged, rama feature/sprint3-fleet-management y commits de llegastian11 sobre el dashboard, la separación de flotas y los reportes recientes.
+
+Fuente — [GitHub, registro del PR](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/8/commits). Captura del 29/11/2026.
+
+[![Commits de Gonzalo Samuel en el PR 9 del backend](assets/chapter-5/sprint-3/github-pr9-gonzalo.jpg)](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9/commits)
+
+**Figura 5.35.** PR #9 del backend. La lista de commits identifica a GoldQP como autor de los cambios de Vehicle Information y la cabecera registra el merge ejecutado por Fenfito.
+
+Fuente — [GitHub, registro del PR](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9/commits). Captura del 29/11/2026.
+
+[![Commits de Jefferson en el PR 4 del backend](assets/chapter-5/sprint-3/github-pr4-jefferson.jpg)](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/4/commits)
+
+**Figura 5.36.** PR #4 del backend, con commits de Fenfito para suscripciones, monitoreo y alertas, junto con el estado Merged y la rama feature/vehicle-monitoring.
+
+Fuente — [GitHub, registro del PR](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/4/commits). Captura del 29/11/2026.
+
+[![Commits de Rodrigo en el PR 37 del informe](assets/chapter-5/sprint-3/github-pr37-rodrigo.jpg)](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/37/commits)
+
+**Figura 5.37.** PR #37 del informe. La pestaña Commits muestra la autoría de rod670 en las correcciones de arquitectura y diagramas del capítulo IV. La cabecera registra su integración por GoldQP.
+
+Fuente — [GitHub, registro del PR](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/37/commits). Captura del 29/11/2026.
+
+[![Commits de Eduardo y merge del PR 36 del informe](assets/chapter-5/sprint-3/github-pr36-eduardo.jpg)](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/36)
+
+**Figura 5.38.** PR #36 del informe. La conversación muestra los dos commits añadidos por EduardooGV y el merge de GoldQP para las mejoras de criterios de aceptación y trazabilidad del capítulo III.
+
+Fuente — [GitHub, registro del PR](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/36). Captura del 29/11/2026.
+
+Las capturas complementan la matriz de autoría del Anexo G. La cabecera del PR identifica su integración y la pestaña Commits permite distinguir a los autores de los cambios. Las pruebas funcionales y las revisiones humanas conservan sus estados documentados.
+
 ## 5.3 Validation Interviews
 
 ### 5.3.1 Diseño de Entrevistas

@@ -71,6 +71,8 @@ Los videos de entrevistas permanecen enlazados individualmente en el capítulo I
 
 La revisión documental del 29 de noviembre de 2026 parte de `develop`, commit [cebf0ec](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/cebf0ec026bc3f4fbe92701c77f444d8f705fe70), y del informe docente de AV2 emitido el 23 de noviembre. Se consultaron metadatos públicos de PR, commits, merges y revisiones. Las pruebas actuales conservan su fecha de ejecución. Los cambios de Sprint 4, posteriores a AV2, quedan fuera de la acreditación de Sprint 3.
 
+Las [figuras 5.33–5.38 de la sección 5.2.3.8](06-chapter-5-implementation-validation-deployment.md#evidencia-visual-de-pull-requests-y-aportes-individuales) presentan las capturas originales de GitHub con PR y commits de los cinco integrantes.
+
 ### Aportes individuales verificables
 
 | Integrante | Aporte identificado | Commit con autoría | PR o registro de integración |
@@ -125,6 +127,7 @@ Las revisiones `COMMENTED` del bot son comentarios automatizados. En la muestra 
 | 5.28–5.31 | Configuración y despliegue Railway | Vinculación y configuración del servicio | No permiten reconstruir una prueba de escritura en MySQL. |
 | 5.32 | Reproductor About-the-Product | Ubicación del video en la landing | La imagen no prueba reproducción completa ni aceptación del flujo. |
 | 5.22–5.23 | Network y Contributors de Sprint 2 | Actividad histórica registrada | Corresponden a TB1. La evidencia individual de AV2 se detalla por commits y PR. |
+| 5.33–5.38 | PR del informe y commits individuales de los cinco integrantes | Estado Merged, ramas y autoría visibles en GitHub | Capturas del 29/11/2026 de registros históricos de AV2. Las revisiones humanas y la aceptación funcional requieren evidencia propia. |
 
 ### Seguimiento de observaciones AV1, TB1 y AV2
 
