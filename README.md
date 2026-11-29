@@ -65,9 +65,9 @@ El frontend contiene actualmente los seis módulos anteriores y el módulo trans
 | Landing Page | HTML5, CSS3 y JavaScript |
 | Frontend Web Application | Angular, TypeScript y Angular Material |
 | API simulada | JSON Server con datos de demostración |
-| Backend definitivo | Java 25, Spring Boot, Spring Web MVC y Spring Data JPA |
+| Backend de AV2 | Java 21 LTS, Spring Boot, Spring Web MVC y Spring Data JPA. El cambio desde Java 25 consta en el [commit f68bf14](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/f68bf1454a7816af21f96af61f516f67ac818170). |
 | Documentación de API | OpenAPI mediante Swagger UI |
-| Persistencia objetivo | Base de datos relacional; PostgreSQL o MySQL según la configuración final |
+| Persistencia de AV2 | MySQL en Railway y H2 para desarrollo local, según la configuración documentada en el capítulo V. |
 | Arquitectura | Monolito modular organizado con Domain-Driven Design y bounded contexts |
 
 Los diagramas de arquitectura del Capítulo IV representan el diseño objetivo. La API simulada, los conectores oficiales, pagos, notificaciones, tareas programadas y persistencia de producción deben distinguirse de las funcionalidades efectivamente implementadas y verificadas.
@@ -83,7 +83,7 @@ Los diagramas de arquitectura del Capítulo IV representan el diseño objetivo. 
 | Frontend publicado | [blip-fleetproof.netlify.app](https://blip-fleetproof.netlify.app/) | Publicación documentada en Netlify |
 | Fake API | [blip-fleetproof-fake-api](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-fake-api) | JSON Server para demostración; no equivale al backend definitivo |
 | Fake API desplegada | [fleetproof-fake-api.onrender.com](https://fleetproof-fake-api.onrender.com/) | URL documentada; disponibilidad y contratos deben verificarse antes de la entrega |
-| Backend Spring Boot | [blip-fleetproof-backend](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend) | Base DDD y primeras ramas de bounded contexts publicadas |
+| Backend Spring Boot | [blip-fleetproof-backend](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend) | Seis contextos integrados en AV2. PR y autoría contrastados en el Anexo G. |
 
 ## Estado por entrega
 
@@ -127,7 +127,7 @@ Las sesiones de Sprint 3 fueron demostraciones moderadas: el moderador controló
 |---|---|---|
 | Segmento empresarial prioritario | Documentado | Empresas con flotas pequeñas y medianas; particulares como segmento complementario |
 | Problema y propuesta de valor | Documentado | Sustentados mediante entrevistas y análisis del dominio |
-| Frontend integrado | Implementado con datos simulados | Requiere cerrar la aceptación trazable de cada historia |
+| Frontend integrado | Configuración Angular dirigida a Spring Boot | Los datos vehiculares de demostración y la activación QR conservan carácter simulado. La aceptación por historia requiere resultados de prueba. |
 | Pruebas autónomas de usabilidad | Pendiente | Las sesiones actuales fueron operadas por el moderador |
 | Hipótesis de innovación | Formuladas | Falta medir tiempo, errores o mejora de trazabilidad frente al proceso actual |
 | Fuentes oficiales | No integradas | La demostración utiliza datos ficticios y Source Fixtures |
@@ -173,3 +173,7 @@ Una funcionalidad se considera:
 - **Desplegada:** cuando existe una URL pública verificada y una evidencia fechada de funcionamiento.
 
 Esta clasificación evita presentar funcionalidades diseñadas o simuladas como resultados terminados o integraciones oficiales.
+
+## Subsanación documental AV2
+
+La revisión local del 29/11/2026 incorpora [evidencia individual de GitHub y matriz de seguimiento](docs/09-annexes.md#anexo-g-subsanación-documental-y-evidencia-github-de-av2). Las [pruebas y accesos pendientes](docs/09-annexes.md#anexo-h-checklist-de-evidencias-por-completar) conservan su estado hasta contar con resultados verificables.

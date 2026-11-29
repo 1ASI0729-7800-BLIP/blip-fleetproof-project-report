@@ -8,6 +8,10 @@
 | 0.4.0 | 2026-11-12 | Equipo BLIP | Integración de las correcciones de los capítulos I–V, actualización del stack a Angular y Spring Boot, incorporación de trazabilidad de requisitos, seis bounded contexts del frontend y validaciones moderadas de Sprint 3. |
 | 0.4.1 | 2026-11-12 | Quintanilla Pozo, Gonzalo Samuel | Revisión transversal del README, Student Outcome, Sprint 3, conclusiones, anexos, workplan y control de calidad; alineación del estado documentado con los repositorios actuales. |
 
+## Subsanación documental local — 29/11/2026
+
+Revisión basada en el feedback AV2 del 23/11/2026. Se contrastaron commits, PR y revisiones de GitHub y se incorporaron los anexos G y H, trazabilidad de tareas y correcciones de coherencia. Base consultada `cebf0ec`. Los resultados corresponden a una revisión local preparada para aprobación.
+
 ## Revisión editorial local — 09/11/2026
 
 Se preparó una revisión de redacción, tablas, referencias, NRC, coherencia del stack, anexos, conclusiones y workplan. Esta revisión no constituye una release ni certifica el cierre funcional de historias. Las pruebas y las evidencias de las entregas mantienen sus fechas originales.
@@ -29,7 +33,7 @@ El equipo BLIP elaborará el informe en Markdown usando GitHub como sistema de c
 | AV1 | Commits, ramas, Pull Requests, merges y capturas de colaboración del informe. | Completado: registro histórico de Sprint 1. |
 | TB1 | Actualización de commits, mejoras sobre feedback y nueva versión del informe. | Documentado: Sprint 2 integrado; se conservan pendientes de aceptación y evidencias finales. |
 | Sprint 3 / preparación de AV2 | Correcciones de los capítulos I–V, validación moderada del frontend e inicio del backend Spring Boot. | Integrado en `develop`; el producto continúa en desarrollo y no constituye cierre final. |
-| AV2 | Evidencias ampliadas de colaboración, validación y mejoras. | En preparación: completar pruebas autónomas, trazabilidad, backend y artefactos de entrega. |
+| AV2 | Evidencias ampliadas de colaboración, validación y mejoras. | Entrega documentada. Subsanación local del 29/11/2026 con trazabilidad GitHub en Anexo G y pendientes reales en Anexo H. |
 | TB2 | Evidencia final de colaboración durante todo el ciclo. | Pendiente: entrega posterior. |
 
 ## Convenciones de GitFlow
@@ -38,7 +42,7 @@ El equipo BLIP elaborará el informe en Markdown usando GitHub como sistema de c
 |---|---|
 | Main branch | `main` |
 | Development branch | `develop` |
-| Report feature branch | `feature/sprint<n>-capitulo-<n>` y `feature/sprint<n>-cierre-entrega`; actualmente Sprint 3 |
+| Report feature branch | `feature/sprint<n>-capitulo-<n>`; las ramas existentes de Sprint 3 corresponden a los capítulos 1–5 |
 | Feature branch | `feature/usXXX-<short-name>` |
 | Release branch | `release/vX.Y.Z` |
 | Hotfix branch | `hotfix/<short-name>` |

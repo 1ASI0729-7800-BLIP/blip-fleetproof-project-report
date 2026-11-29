@@ -8,7 +8,7 @@ Las entrevistas y validaciones aportan evidencia cualitativa sobre el problema y
 
 ## Diseño e implementación
 
-El frontend utiliza Angular, TypeScript y Angular Material, y está organizado en seis bounded contexts: Identity and Access Management, Subscription Management, Vehicle Information, Fleet Management, Report Management y Vehicle Monitoring, además de `shared`. Durante Sprint 3 se retiró el consumo de JSON Server y se configuró la URL pública del backend; la nueva versión compiló correctamente, aunque todavía debe publicarse y recorrerse desde Netlify.
+El frontend utiliza Angular, TypeScript y Angular Material, y está organizado en seis bounded contexts: Identity and Access Management, Subscription Management, Vehicle Information, Fleet Management, Report Management y Vehicle Monitoring, además de `shared`. Durante Sprint 3 se retiró el consumo de JSON Server y se configuró la URL pública del backend; el informe registra su publicación en Netlify y una consulta de lectura al backend. La aceptación por historia sigue requiriendo pruebas específicas de entradas, respuestas y persistencia.
 
 El backend se consolidó como un monolito modular en Java 21 y Spring Boot, organizado mediante Domain-Driven Design y persistencia con Spring Data JPA. La versión desplegada en Railway utiliza MySQL, publica Swagger y 15 rutas OpenAPI para los seis contextos. Las comprobaciones públicas obtuvieron HTTP 200 y CORS autorizó el dominio de Netlify. Este avance no equivale todavía a integración con fuentes vehiculares oficiales ni a autenticación y pagos de producción.
 

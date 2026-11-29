@@ -468,7 +468,7 @@ El diagrama de nivel C3 desglosa los componentes internos de la API propuesta en
 <img width="709" height="670" alt="image" src="https://github.com/user-attachments/assets/7a51f6fb-e0e5-41aa-af0d-233545c0c934" />
 
 
-**Explicación, decisiones y relación con otros artefactos:** El diagrama de despliegue representa la distribución objetivo en infraestructura cloud: Landing Page y Frontend SPA en CDN, API RESTful y procesos programados en un contenedor Linux PaaS, base de datos relacional PostgreSQL gestionada y conexiones seguras vía HTTPS/TLS hacia proveedores autorizados de pagos, almacenamiento, notificaciones y consultas registrales. Estos componentes externos no se consideran implementados mientras no exista integración y evidencia verificable; la solución actual utiliza datos simulados y el backend se encuentra en desarrollo.
+**Explicación, decisiones y relación con otros artefactos:** El diagrama de despliegue representa la distribución objetivo en infraestructura cloud: Landing Page y Frontend SPA en CDN, API RESTful y procesos programados en un contenedor Linux PaaS, base de datos relacional PostgreSQL gestionada y conexiones seguras vía HTTPS/TLS hacia proveedores autorizados de pagos, almacenamiento, notificaciones y consultas registrales. Estos componentes externos no se consideran implementados mientras no exista integración y evidencia verificable; la entrega AV2 documenta un backend Spring Boot desplegado con MySQL. Las fuentes vehiculares y el pago QR conservan datos o comportamiento simulados. PostgreSQL corresponde al diseño objetivo de esta figura.
 
 ## 4.7 Software Object-Oriented Design
 
@@ -502,7 +502,7 @@ Para garantizar el desacoplamiento y la consistencia eventual entre los módulos
 
 ### 4.8.1 Database Diagrams
 
-El diagrama de base de datos representa el modelo relacional propuesto para PostgreSQL mediante Spring Data JPA, organizando las tablas normalizadas en función de los seis Bounded Contexts del sistema.
+El diagrama de base de datos representa el modelo relacional propuesto para PostgreSQL mediante Spring Data JPA. El despliegue documentado en AV2 utiliza MySQL. El esquema conceptual organiza las tablas normalizadas en función de los seis Bounded Contexts del sistema.
 <img width="757" height="479" alt="image" src="https://github.com/user-attachments/assets/7da5e8de-b91b-4711-b46c-d4571b0e54f2" />
 
 Explicación, decisiones y relación con otros artefactos:

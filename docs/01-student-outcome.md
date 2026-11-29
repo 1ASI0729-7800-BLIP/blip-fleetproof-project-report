@@ -21,3 +21,7 @@ El curso contribuye al **ABET - EAC - Student Outcome 3: capacidad de comunicars
 - Anexos: repositorios, despliegues, videos y archivos finales disponibles.
 
 El historial de GitHub permite comprobar contribuciones escritas e integraciones. Sin embargo, la cantidad de commits no sustituye la calidad del aporte ni acredita por sí sola el dominio oral del trabajo realizado.
+
+## Trazabilidad individual de AV2
+
+Los commits de Sebastian, Gonzalo Samuel, Jefferson, Rodrigo y Eduardo se detallan con su autoría y Pull Requests en el [Anexo G](09-annexes.md#anexo-g-subsanación-documental-y-evidencia-github-de-av2). La apertura de un PR, la autoría de sus commits y el merge son acciones distintas. La consulta de revisiones no identificó aprobaciones humanas formales en los PR muestreados.

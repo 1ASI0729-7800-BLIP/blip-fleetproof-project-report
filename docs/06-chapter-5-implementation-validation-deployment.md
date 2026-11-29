@@ -30,8 +30,8 @@ En esta sección se describen las herramientas de software seleccionadas para da
 | **HTML5** | Lenguaje de marcado para estructurar el contenido de la Landing Page. | [https://developer.mozilla.org/es/docs/Web/HTML](https://developer.mozilla.org/es/docs/Web/HTML) |
 | **CSS3** | Lenguaje de estilos para definir la apariencia visual y responsiva de la Landing Page. | [https://developer.mozilla.org/es/docs/Web/CSS](https://developer.mozilla.org/es/docs/Web/CSS) |
 | **Angular** | Framework del frontend desarrollado con TypeScript y Angular Material. | [Angular](https://angular.dev/) |
-| **Java (JDK 21+)** |Lenguaje de programación fuertemente tipado para la implementación de la lógica de dominio y servicios backend. | https://www.oracle.com/java/technologies/downloads/ |
-| **Spring Boot** | Framework de backend en Java para la creación de microservicios y APIs RESTful desacopladas mediante Domain-Driven Design (DDD). | https://spring.io/projects/spring-boot |
+| **Java (JDK 21 LTS en AV2)** |Lenguaje de programación fuertemente tipado para la implementación de la lógica de dominio y servicios backend. | https://www.oracle.com/java/technologies/downloads/ |
+| **Spring Boot** | Framework de backend en Java para la construcción del monolito modular y sus APIs RESTful mediante Domain-Driven Design (DDD). | https://spring.io/projects/spring-boot |
 
 * **Diseño de Arquitectura de Software**
 
@@ -1112,7 +1112,7 @@ Durante el Sprint 2, el equipo aplicó el modelo GitFlow organizando el trabajo 
 
 Para consolidar Sprint 2 se utilizaron ramas especializadas y una rama de integración. Las capturas históricas acreditan ramas, commits y Contributors; los identificadores de Pull Request no se reconstruyen en esta sección cuando no existe una referencia verificable. Los Pull Requests #9 a #14 corresponden a la integración posterior de Sprint 3 y se registran en 5.2.3.8.
 
-A continuación se presentan los analíticos del repositorio frontend que sustentan el esfuerzo y la colaboración equitativa del equipo durante el ciclo de desarrollo:
+A continuación se presentan los analíticos históricos del repositorio frontend que muestran la actividad registrada por el equipo durante el ciclo de desarrollo:
 
 ![Network graph del repositorio frontend](assets/chapter-5/sprint-2/18-github-network.png)
 
@@ -1150,12 +1150,12 @@ A continuación se presenta el sprint planning de esta tercera entrega, donde se
 | Sprint 2 Retrospective Summary | Como aprendizaje para la siguiente etapa, se identificó la necesidad de sustituir progresivamente los datos simulados por contratos REST, mantener la misma estructura DDD en cada bounded context y centralizar las clases transversales en `shared`.<br>También se acordó documentar los endpoints mediante OpenAPI y Swagger antes de iniciar la conexión con Angular. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Nuestro enfoque está en desarrollar la primera versión funcional del Backend Web Service de FleetProof utilizando Java, Spring Boot y Domain-Driven Design.<br>Buscamos implementar la base compartida y los bounded contexts Vehicle Information, Fleet Management y Report Management, exponiendo endpoints REST documentados con OpenAPI y Swagger.<br>Esto se confirmará al ejecutar localmente las operaciones de vehículos, flotas, casos de resolución y reportes, dejando iniciada la conexión con el frontend Angular y preparado el trabajo posterior de despliegue en Railway. |
-| Sprint 3 Velocity | 28 Story Points desarrollados |
+| Sprint 3 Velocity | No calculada con aceptación verificable. El compromiso documentado es de 28 Story Points. |
 | Sum of Planned Story Points | 28: US03 (5), US04 (5), US05 (5), US10 (5) y US12 (8), según el Product Backlog del capítulo III. |
 
 #### 5.2.3.2 Aspect Leaders and Collaborators
 
-La matriz LACX representa los aspectos técnicos del backend abordados durante el Sprint 3. La integración y el despliegue continúan como trabajo del equipo para cerrar la iteración.
+La matriz LACX representa las responsabilidades previstas del Sprint 3. La integración y el despliegue están documentados en las secciones 5.2.3.4–5.2.3.7. La autoría de commits, apertura de PR y ejecución de merges se contrastan individualmente en el Anexo G.
 
 | Team Member Last Name, First Name | GitHub Username | Backend Base & Shared L/C | Vehicle Information L/C | Fleet Management L/C | Report Management L/C | Frontend Integration L/C | Railway Deployment L/C |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -1199,6 +1199,23 @@ La matriz LACX representa los aspectos técnicos del backend abordados durante e
 </table>
 
 Las tareas continúan la numeración de Sprint 2, desde T26 hasta T35, y suman 62 horas planificadas. El backend consolidado, MySQL y el despliegue en Railway se encuentran completados. La compilación pública de Angular en Netlify apunta a Railway.
+
+##### Trazabilidad documental de tareas y aceptación
+
+La revisión del 29 de noviembre de 2026 recuperó la evidencia de GitHub correspondiente a AV2. El estado de implementación y merge se registra por separado del resultado de aceptación funcional.
+
+| Tarea original | Historia o alcance | Autoría verificable | Evidencia | Resultado acreditado y aceptación por completar |
+|---|---|---|---|---|
+| T26–T27 | Base técnica y Shared | Gonzalo, `GoldQP` | Backend [PR #9](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9), commits de dependencias, auditoría y manejo de errores | Código integrado. Falta resultado reproducible de arranque y pruebas asociado a estas tareas. |
+| T28 | OpenAPI y Swagger | Responsabilidad prevista de Gonzalo | 5.2.3.5–5.2.3.6 y [configuración histórica](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/blob/9ade1e7de9d7d0804ec97d7b952155220f8682cb/build.gradle) | Contrato y capturas disponibles. La estimación original es de 3 horas y no cumple el rango de 4–8 observado en TB1. No se altera retroactivamente. |
+| T29 | US03, US05 | Gonzalo, `GoldQP` | Backend [PR #9](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9) | Controlador integrado. Falta prueba de recurso existente y recurso inexistente con entrada y respuesta. |
+| T30 | US10, US12 | Gonzalo, `GoldQP` | Backend [PR #7](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/7) | Flotas y casos integrados. Falta acreditar asignación y cierre con evidencia mediante pruebas. |
+| T31 | US03, US04 | Gonzalo, `GoldQP` | Backend [PR #8](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/8) | Reportes, fuentes y hallazgos integrados. Falta aceptación del cálculo y explicación del riesgo. |
+| T32 | Integración de contextos | Jefferson, `Fenfito`, ejecutó los merges #4–#9 | Backend [PR #4](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/4) y Anexo G | Integración en `develop` registrada. El merge no acredita revisión humana ni aceptación funcional. |
+| T33 | Conexión Angular–Spring Boot | Responsabilidad colectiva documentada | 5.2.3.5 y 5.2.3.7 | URL y lectura histórica registradas. Falta atribuir commit de integración y acreditar escritura y persistencia. |
+| T34–T35 | MySQL y Railway | Responsabilidad colectiva documentada | [Commit de despliegue](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/94e590544a685565fb2fc9ab3ce8d6b120ef9072) y figuras 5.24–5.31 | Configuración y publicación documentadas. Falta prueba de persistencia y registro de aceptación. |
+
+Las estimaciones originales T26–T35 suman 62 horas planificadas. No existen partes de horas que permitan presentarlas como tiempo ejecutado. El alcance también contiene US08, US09 y US11 en los PR de usuarios, suscripciones y monitoreo, pero el compromiso original de 28 puntos no las incluye. Su incorporación al alcance requiere ratificación del equipo y estimaciones propias, sin recalcular retrospectivamente la velocidad.
 
 #### 5.2.3.4 Development Evidence for Sprint Review
 
@@ -1267,7 +1284,7 @@ Springdoc genera el documento OpenAPI en `/v3/api-docs` y Swagger UI en `/swagge
 
 #### 5.2.3.7 Software Deployment Evidence for Sprint Review
 
-El backend se publicó en Railway mediante un `Dockerfile` multietapa con Java 21 LTS y un archivo `railway.json` que utiliza `/v3/api-docs` como health check. En el mismo proyecto se aprovisionó MySQL y se configuró su conexión mediante referencias de variables, sin versionar credenciales. El frontend conserva su despliegue en Netlify y su configuración de producción ya contiene la URL pública del backend; queda desplegar ese cambio y comprobar el recorrido desde el navegador.
+El backend se publicó en Railway mediante un `Dockerfile` multietapa con Java 21 LTS y un archivo `railway.json` que utiliza `/v3/api-docs` como health check. En el mismo proyecto se aprovisionó MySQL y se configuró su conexión mediante referencias de variables, sin versionar credenciales. El frontend conserva su despliegue en Netlify y su configuración de producción contiene la URL pública del backend. La comprobación histórica de lectura desde Netlify está registrada a continuación. La aceptación de escritura y persistencia requiere su propia prueba.
 
 * **Plataforma del frontend:** Netlify.
 * **URL documentada del frontend:** [https://blip-fleetproof.netlify.app/](https://blip-fleetproof.netlify.app/).
@@ -1320,6 +1337,8 @@ El trabajo del backend se dividió por bounded context para evitar mezclar cambi
 | Equipo BLIP | Revisión de contratos, conexión de los servicios Angular y comprobación del entorno público. | Backend y comunicación de lectura desde Netlify verificados. |
 
 La principal lección del sprint es que cada bounded context debe conservar la misma estructura DDD y compartir únicamente elementos transversales mediante `shared`. La integración exigió unificar DTOs, prefijos `/api/v1`, CORS y manejo de errores antes de retirar JSON Server. Railway permitió publicar el backend y MySQL sin versionar credenciales.
+
+La trazabilidad individual de commits y Pull Requests recuperada para los cinco integrantes se encuentra en el [Anexo G](09-annexes.md#anexo-g-subsanación-documental-y-evidencia-github-de-av2). Las revisiones consultadas se distinguen de los merges y de los resultados funcionales.
 
 ## 5.3 Validation Interviews
 

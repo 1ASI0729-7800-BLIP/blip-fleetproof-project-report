@@ -20,7 +20,7 @@ Los enlaces de despliegue se registran según las evidencias aportadas; no impli
 
 | Evidencia | Ubicación | Alcance |
 |---|---|---|
-| Planning, LACX y backlog T12–T25 | [Sprint 2](06-chapter-5-implementation-validation-deployment.md#522-sprint-2) | Plan y responsabilidades; horas y aceptación por confirmar. |
+| Planning, LACX y backlog T12–T25 | [Sprint 2](06-chapter-5-implementation-validation-deployment.md#522-sprint-2) | Estimaciones y responsables registrados. La aceptación debe contrastarse con resultados de prueba por historia. |
 | Commits por contexto | Capítulo V, 5.2.2.4 | Historial de implementación. |
 | 13 capturas locales | Capítulo V, 5.2.2.5 | Acceso, vistas, idiomas y móvil. |
 | Cuatro capturas Render/Netlify | Capítulo V, 5.2.2.7 | Distinguir construcción de publicación. |
@@ -64,3 +64,108 @@ Las 19 imágenes se conservan en `assets/chapter-5/sprint-2/` (ruta relativa a e
 Cada evidencia nueva debe indicar fecha, autor o responsable, historia o tarea relacionada, entorno (local o público), resultado observado y limitaciones. Conservar las evidencias de Sprint 1 y Sprint 2; las nuevas ramas de Sprint 3 no sustituyen los antecedentes de las entregas.
 
 Los videos de entrevistas permanecen enlazados individualmente en el capítulo II. No duplicar grabaciones ni publicar credenciales. Las nuevas pruebas no deben atribuirse a fechas o participantes distintos de los reales.
+
+## Anexo G. Subsanación documental y evidencia GitHub de AV2
+
+### Alcance y fecha de la revisión
+
+La revisión documental del 29 de noviembre de 2026 parte de `develop`, commit [cebf0ec](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/cebf0ec026bc3f4fbe92701c77f444d8f705fe70), y del informe docente de AV2 emitido el 23 de noviembre. Se consultaron metadatos públicos de PR, commits, merges y revisiones. Las pruebas actuales conservan su fecha de ejecución. Los cambios de Sprint 4, posteriores a AV2, quedan fuera de la acreditación de Sprint 3.
+
+### Aportes individuales verificables
+
+| Integrante | Aporte identificado | Commit con autoría | PR o registro de integración |
+|---|---|---|---|
+| Sebastian Reyes Limo (`llegastian11`) | Rediseño del dashboard, separación de flotas y límite de reportes recientes | [41df210](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/41df2109d5dcbd120c6e9c9f01acd82d82f0ef77) | [PR #8](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/8) |
+| Gonzalo Samuel Quintanilla (`GoldQP`) | Agregado, persistencia, servicio y controlador de vehículos | [3b3b3a5](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/3b3b3a51fa414d7aabed36bd67894d6a1dd8760e) | [PR #9](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9) |
+| Jefferson Morales (`Fenfito`) | Implementación del contexto de monitoreo y alertas | [eef31de](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/eef31de309cb6f8180b1162f4275a1a37cdddfe8) | [PR #4](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/4) |
+| Rodrigo Gómez De La Torre (`rod670`) | Convenciones del capítulo V y normalización de URLs | [a751d0e](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/a751d0e3b3ef845592143168f57a5c8f07fb4468) | [PR #38](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/38) |
+| Eduardo Gorbeña Vargas (`EduardooGV`) | Criterios de aceptación y trazabilidad del capítulo III | [80c6bf5](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/80c6bf5cdf4d14bea4d8121bca52b32ecbc8d790) | [PR #36](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/36) |
+
+Sebastian documentó las validaciones mediante el [commit f0afebd](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/f0afebde9946a73f31dc77f13e25ec55b4397e5b), recuperado del historial del informe. Rodrigo también aporta los diagramas del capítulo IV mediante PR #37 y Eduardo los capítulos I y II mediante PR #34 y #35.
+
+### Autoría, merge y revisiones
+
+| Repositorio | PR y alcance | Autores de commits | Ejecutó el merge | Fecha de merge UTC | Revisiones recuperadas |
+|---|---|---|---|---|---|
+| blip-fleetproof-backend | [#9](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9) · Feature/vehicle information | GoldQP | Fenfito | 2026-11-13T03:55:15Z | copilot-pull-request-reviewer[bot] (COMMENTED) |
+| blip-fleetproof-backend | [#8](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/8) · Feature/report management | Fenfito, GoldQP | Fenfito | 2026-11-13T03:57:39Z | copilot-pull-request-reviewer[bot] (COMMENTED) |
+| blip-fleetproof-backend | [#7](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/7) · Feature/fleet management | GoldQP | Fenfito | 2026-11-13T03:57:55Z | copilot-pull-request-reviewer[bot] (COMMENTED) |
+| blip-fleetproof-backend | [#4](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/4) · Feature/vehicle monitoring | Fenfito | Fenfito | 2026-11-13T04:03:11Z | copilot-pull-request-reviewer[bot] (COMMENTED) |
+| blip-fleetproof-project-report | [#34](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/34) · Enhance Chapter 1 with additional business and user outcome assumptions | EduardooGV | GoldQP | 2026-11-12T15:51:47Z | Sin revisiones formales registradas |
+| blip-fleetproof-project-report | [#35](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/35) · Enhance chapter 2 with clearer evidence and segmented insights | EduardooGV | GoldQP | 2026-11-12T15:54:11Z | Sin revisiones formales registradas |
+| blip-fleetproof-project-report | [#36](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/36) · Enhance chapter 3 requirements with acceptance criteria and traceability | EduardooGV | GoldQP | 2026-11-12T15:55:07Z | Sin revisiones formales registradas |
+| blip-fleetproof-project-report | [#37](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/37) · Update diagrams and documentation for Spring Boot and PostgreSQL | rod670 | GoldQP | 2026-11-12T15:56:15Z | Sin revisiones formales registradas |
+| blip-fleetproof-project-report | [#38](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/38) · Standardize documentation for Angular and Spring Boot integration | GoldQP, llegastian11, rod670 | GoldQP | 2026-11-12T16:11:17Z | Sin revisiones formales registradas |
+| blip-fleetproof-frontend | [#8](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/8) · feat(fleet-management): rediseño del dashboard | llegastian11 | llegastian11 | 2026-11-11T03:15:31Z | Sin revisiones formales registradas |
+| blip-fleetproof-frontend | [#10](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/10) · Simula la activación de planes de monitoreo por QR | llegastian11 | llegastian11 | 2026-11-11T04:27:23Z | Sin revisiones formales registradas |
+
+Las revisiones `COMMENTED` del bot son comentarios automatizados. En la muestra consultada no constan aprobaciones humanas formales. Un merge acredita integración del cambio. La evaluación funcional se acredita mediante resultados de pruebas. El repositorio de la landing no devolvió PR en la consulta pública, por lo que su colaboración debe sustentarse en commits u otras evidencias existentes.
+
+### Matriz de criterios y evidencias
+
+| Criterio AV2 | Ubicación del informe | Evidencia disponible | Estado de subsanación |
+|---|---|---|---|
+| Sprint Backlog | 5.2.3.1–5.2.3.4 | T26–T35, 62 horas planificadas y tabla de trazabilidad | Enlaces recuperados. Faltan resultados de aceptación, tareas de US08/US09/US11 y revisar T28 de 3 horas. |
+| Landing responsive | 5.2.1.5 y 5.2.1.7 | Capturas históricas y URL Netlify | Disponibilidad actual comprobada. Faltan pruebas con resoluciones y resultados. |
+| Frontend desplegado | 5.2.3.5 y 5.2.3.7 | Netlify, lectura histórica y configuración de integración documentada | Falta prueba de escritura y persistencia con entrada y respuesta. |
+| API REST | 5.2.3.6 | Contratos, Swagger, capturas y PR backend #4, #7–#9 | Contratos localizables. Faltan pruebas representativas completas y persistencia. |
+| Colaboración | 5.2.3.8 y Anexo G | Autoría individual, commits y PR de los cinco integrantes | Trazabilidad documental ampliada. Revisiones humanas pendientes de acreditar. |
+| Validaciones | 5.3.1–5.3.3 | Dos sesiones moderadas con minutos y hallazgos | Falta ejecución autónoma y revalidación de mejoras. |
+| About-the-Product | 5.4 | Enlace, duración y figura 5.32 | Documentado. Falta verificación audiovisual y minutaje por funcionalidad en esta auditoría. |
+| About-the-Team | Conclusiones | Enlace y duración | Cinco participantes declarados. Faltan minutajes individuales y retrospectiva completa. |
+| Mejora continua | Anexo G | Matriz de seguimiento y correcciones editoriales | Subsanación parcial. Pendientes explícitos en Anexo H. |
+| Comunicación | README, capítulos y anexos | Índice y referencias cruzadas | Corregidas contradicciones de despliegue, stack y aceptación. |
+
+### Figuras, resultado y limitación
+
+| Figura | Evidencia representada | Resultado que acredita | Limitación |
+|---|---|---|---|
+| 5.24 | Backend activo en Railway | Estado de publicación visible | No acredita operaciones de negocio ni persistencia. |
+| 5.25–5.27 | Swagger y contratos publicados | Endpoints disponibles en la captura | No contienen una batería de peticiones y respuestas ejecutadas. |
+| 5.28–5.31 | Configuración y despliegue Railway | Vinculación y configuración del servicio | No permiten reconstruir una prueba de escritura en MySQL. |
+| 5.32 | Reproductor About-the-Product | Ubicación del video en la landing | La imagen no prueba reproducción completa ni aceptación del flujo. |
+| 5.22–5.23 | Network y Contributors de Sprint 2 | Actividad histórica registrada | Corresponden a TB1. La evidencia individual de AV2 se detalla por commits y PR. |
+
+### Seguimiento de observaciones AV1, TB1 y AV2
+
+| Observación | Corrección o evidencia localizada | Estado |
+|---|---|---|
+| NRC inconsistente | Texto Markdown actual normalizado a 7800. Commit histórico [b179656](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/b1796567f656b6a0a657f00be69845e5b30091e4). | Subsanado en el texto revisado. Verificar archivos exportados y texto incrustado en imágenes. |
+| Backlog sin vínculo a resultados | Tabla T26–T35 con PR y límites de aceptación en 5.2.3.3. | Parcial. Falta ejecución y aceptación por tarea. |
+| Tareas de 4–8 horas | T28 conserva estimación histórica de 3 horas. | Abierto. Confirmar corrección de planificación con equipo sin inventar horas ejecutadas. |
+| Colaboración solo declarada | Tabla de los cinco integrantes y revisión de PR en este anexo. | Parcial. Autoría y merges comprobados. Faltan aprobaciones humanas y resultados de aceptación. |
+| Descubrimiento y validación confundidos | Capítulo II conserva entrevistas de descubrimiento. Sección 5.3 identifica validaciones moderadas del 11/11/2026. | Distinción documental incorporada. Falta validación autónoma. |
+| Videos identificados como ausentes | 5.4 y Conclusiones contienen enlaces y duración. | Documentados. Verificación audiovisual y retrospectiva individual por completar. |
+| Stack y despliegue contradictorios | Java 21 confirmado por [f68bf14](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/f68bf1454a7816af21f96af61f516f67ac818170). MySQL diferenciado del diseño PostgreSQL. Eliminada afirmación desactualizada de publicación pendiente. | Subsanado en texto. Diagramas gráficos requieren contraste visual. |
+| Responsive insuficientemente probado | Capturas históricas conservadas y landing accesible hoy. | Abierto. Registrar resoluciones, pruebas y resultados. |
+
+### Comprobaciones públicas del 29/11/2026
+
+Estas comprobaciones fueron de lectura y corresponden al estado actual de los servicios.
+
+| Recurso | Resultado observado | Alcance |
+|---|---|---|
+| [Landing Netlify](https://fleetproof-landingpage.netlify.app/) | HTTP 200 | Acceso al documento HTML. |
+| [Frontend Netlify](https://blip-fleetproof.netlify.app/) | HTTP 200 | Acceso al documento HTML. Falta observar las peticiones de la sesión desde el navegador. |
+| [Swagger Railway](https://blip-fleetproof-backend-production.up.railway.app/swagger-ui/index.html) | HTTP 200 | Acceso a la interfaz de documentación. |
+| [OpenAPI Railway](https://blip-fleetproof-backend-production.up.railway.app/v3/api-docs) | HTTP 200, 21 rutas y 36 operaciones | El contrato actual incluye telemetría de Sprint 4. No sustituye las 15 rutas históricas documentadas para AV2. |
+| `GET /api/v1/vehicles/9223372036854775807` | HTTP 404 | Respuesta a identificador sin recurso. No se certifica el formato del error ni se completa US05 con esta única petición. |
+
+La revisión de HTML y scripts de entrada no permitió confirmar la URL de Railway utilizada por la sesión Angular actual. La lectura histórica desde Netlify permanece fechada en el capítulo V. La comprobación actual de integración y persistencia queda abierta.
+
+## Anexo H. Checklist de evidencias por completar
+
+- [ ] Ejecutar un flujo con usuario autorizado desde Angular hasta Spring Boot, registrar entrada, petición, respuesta y resultado visible, y comprobar persistencia tras recargar. Incorporar en 5.2.3.5.
+- [ ] Ejecutar pruebas representativas de API con registros de prueba autorizados, incluyendo éxito, validación, acceso y recurso inexistente. Adjuntar payloads saneados y resultado esperado/obtenido en 5.2.3.6.
+- [ ] Acreditar persistencia MySQL mediante acceso autorizado o evidencia del responsable de Railway. Añadir en 5.2.3.7.
+- [ ] Registrar pruebas responsive de landing y frontend con resolución, navegador, captura y resultado. Vincular con 5.2.1.5 y 5.2.3.5.
+- [ ] Completar ejecución autónoma con participantes y revalidación de mejoras, incluyendo tareas, ayudas, resultado y nueva grabación. Añadir en 5.3.
+- [ ] Vincular cada hallazgo de Cristhian y Roxana con corrección, commit, prueba y resultado de revalidación. Conservar abiertos los cambios sin evidencia.
+- [ ] Confirmar la fecha de Sprint Planning 3. El informe registra 12/11/2026 a las 6:00 PM, mientras existen commits del sprint desde el 11/11/2026. Aclarar si fue planificación inicial o una reunión de seguimiento.
+- [ ] Confirmar planificación de US08, US09 y US11, responsables de T33–T35 y ajuste justificado de T28. Completar backlog sin modificar retrospectivamente horas ejecutadas ni aceptación.
+- [ ] Acreditar revisiones humanas con comentarios o aprobaciones reales. La revisión actual no encontró aprobaciones humanas formales en los PR muestreados.
+- [ ] Verificar reproducción completa, permisos y minutaje de ambos videos. Completar aportes, obstáculos, aprendizajes y compromisos individuales en retrospectiva.
+- [ ] Revisar texto incrustado en diagramas y figuras para contrastar PostgreSQL objetivo y MySQL de AV2, y comprobar NRC en PDF y metadatos exportados.
+- [ ] Incorporar URL exacta de carpeta de complementarios AV2 y prototipo navegable cuando el equipo identifique esos recursos. El informe conserva los enlaces individuales de videos.
+
+Las pruebas que requieran escritura en la aplicación pública, cuentas, MySQL o intervención de participantes deben realizarse con acceso autorizado y registrarse con su fecha real. Su ausencia de evidencia no determina por sí sola que la funcionalidad falle.
