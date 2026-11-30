@@ -129,18 +129,20 @@ Las sesiones de Sprint 3 fueron demostraciones moderadas: el moderador controló
 | Backend definitivo | Desplegado en Railway | La app pública apunta a Railway. Se verificó una consulta de lectura desde Netlify. |
 | Swagger | Público en Railway | [Swagger UI](https://blip-fleetproof-backend-production.up.railway.app/swagger-ui/index.html) |
 
-## Pendientes antes del cierre de la siguiente entrega
+## Checklist de cierre de la entrega
 
-1. Completar el Sprint Backlog con historias de IAM, suscripciones, flotas, casos, alertas y cierre de observaciones.
-2. Vincular cada User Story con tarea, responsable, rama, commit, Pull Request, prueba y evidencia de aceptación.
-3. Realizar al menos una prueba de usabilidad donde una persona del segmento empresarial opere la aplicación sin ayuda.
-4. Alinear el contrato de consulta de vehículos por `id` o por `plate` entre requisitos, frontend, backend y Swagger.
-5. Diferenciar en todos los capítulos los datos oficiales, declarados, simulados, incompletos y no disponibles.
-6. Complementar las evidencias del [Student Outcome de AV1, TB1 y AV2](docs/01-student-outcome.md).
-7. Incorporar capturas de Postman y Swagger, respuestas HTTP y resultados de pruebas del backend.
-8. Verificar los despliegues públicos y registrar fecha, entorno y resultado observado.
-9. Mantener actualizados los enlaces de los videos y archivos de entrega.
-10. Preparar una release etiquetada cuando el contenido sea aprobado por el equipo.
+- [x] Completar el Sprint Backlog y el refinamiento de US08, US09 y US11; responsables T33–T35 y revisión T28 documentados.
+- [x] Incorporar la matriz de historia, tarea, responsable, commit/PR y prueba en 5.2.4. La aceptación autónoma permanece abierta.
+- [x] Incorporar los aportes de los cinco integrantes en Student Outcome, conclusiones y retrospectiva, conservando AV1, TB1 y AV2.
+- [x] Documentar arquitectura MySQL e IoT y separar fuentes oficiales no integradas de datos declarados o configurados.
+- [x] Adjuntar resultados HTTP, tests y persistencia local en MySQL, con capturas de Workbench e incidencias.
+- [x] Verificar acceso público a landing, frontend, Swagger y videos; incorporar capturas responsive de las vistas comprobadas.
+- [x] Registrar minutajes y decodificación completa de About-the-Product y About-the-Team; complementarios audiovisuales disponibles en Drive.
+- [x] Preparar y publicar releases v4.0.0 de informe, frontend y backend, con el PDF del informe.
+- [ ] Completar pruebas autónomas y revalidación con participantes.
+- [ ] Comprobar sensores en teléfono físico y transmisión desde el despliegue público de IoT Mobile.
+- [ ] Completar aceptación de CSV, comparación histórica y cierre de casos con evidencia.
+- [ ] Acreditar revisiones humanas de PR y alinear afirmaciones de la landing con integraciones demostradas.
 
 ## Tabla de contenidos
 

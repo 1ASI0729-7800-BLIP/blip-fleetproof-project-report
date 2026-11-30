@@ -906,8 +906,8 @@ A continuación se presenta el sprint planning de esta segunda entrega, donde se
 |---|---|
 | **Sprint planning background** | |
 | Date | 2026/09/25 |
-| Time | 12:00–13:00 (referencial) |
-| Location | Llamada grupal en la plataforma Discord |
+| Time | 12:00–13:00 (estimado) |
+| Location | — |
 | Prepared By | Sebastian Reyes Limo |
 | Attendees (to planning meeting) | Sebastian Reyes Limo, Gonzalo Quintanilla, Jefferson Morales, Rodrigo Gómez De La Torre y Eduardo Gorbeña |
 | Sprint 1 Review Summary | Durante el Sprint 1 se implementó la Landing Page de FleetProof para presentar la propuesta de valor, los servicios, los beneficios, los planes y los canales de contacto dirigidos a nuestros segmentos objetivo.<br>El reporte registra su publicación en Netlify y la elaboración de los artefactos iniciales de requisitos y diseño. Estos entregables constituyen la base para desarrollar la Web Application en el Sprint 2. |
@@ -1205,9 +1205,9 @@ A continuación se presenta el sprint planning de esta tercera entrega, donde se
 | Sprint # | Sprint 3 |
 |---|---|
 | **Sprint planning background** | |
-| Date | 2026/11/10 (referencial) |
-| Time | 6:00 PM |
-| Location | Llamada grupal en la plataforma Discord |
+| Date | 2026/11/10 (estimado) |
+| Time | 12:00–13:00 (estimado) |
+| Location | — |
 | Prepared By | Gonzalo Quintanilla |
 | Attendees (to planning meeting) | Sebastian Reyes Limo, Gonzalo Quintanilla, Jefferson Morales, Rodrigo Gómez De La Torre y Eduardo Gorbeña |
 | Sprint 2 Review Summary | Durante el Sprint 2 se desarrolló la primera versión funcional del Frontend Web Application de FleetProof con Angular, organizada mediante los bounded contexts Identity and Access Management, Vehicle Information, Report Management, Vehicle Monitoring, Fleet Management y Subscription Management.<br>Los flujos se implementaron con datos simulados y se integraron en la rama `develop`, dejando preparada la interfaz que consumirá los servicios REST del backend durante el Sprint 3. |
@@ -1283,7 +1283,7 @@ Las estimaciones originales T26–T35 suman 62 horas planificadas. No existen pa
 
 ##### Plan de subsanación del backlog — 29/11/2026
 
-Este refinamiento se propone para el trabajo posterior a AV2; no modifica el compromiso, la velocidad ni las estimaciones históricas de Sprint 3. Las estimaciones son referenciales y la responsabilidad técnica se contrasta con la autoría de los commits; no se presentan como horas ejecutadas.
+Este refinamiento se propone para el trabajo posterior a AV2; no modifica el compromiso, la velocidad ni las estimaciones históricas de Sprint 3. Las estimaciones corresponden a planificación y la responsabilidad técnica se contrasta con la autoría de los commits; no se presentan como horas ejecutadas.
 
 | Referencia | Acción de subsanación y criterio de cierre | Responsable propuesto | Estimación propuesta |
 |---|---|---|---|
@@ -1485,14 +1485,14 @@ Las capturas complementan la matriz de autoría del Anexo G. La cabecera del PR 
 | Campo | Registro |
 |---|---|
 | Período de implementación observado | 25–29/11/2026, según historial de GitHub |
-| Fecha de planificación | 25/11/2026, referencial |
-| Horario | 12:00–13:00, referencial |
+| Fecha de planificación | 25/11/2026, estimada |
+| Horario | 12:00–13:00, estimado |
 | Preparación y consolidación | Equipo BLIP |
 | Objetivo | Integrar telemetría, asegurar pertenencia por cuenta, corregir incidencias y acreditar persistencia y evidencias de la entrega final. |
 | Alcance | Autenticación JWT, siete contextos de backend, panel IoT, aplicación móvil independiente, incidencias y documentación. |
 | Velocidad | No calculada; las comprobaciones funcionales no equivalen a Story Points aceptados. |
 
-Las fechas y el horario de planificación son referenciales. El período de implementación se acredita con commits. No se adjuntan actas ni evidencias de reuniones.
+La fecha y el horario de planificación son estimados. El período de implementación se acredita con commits. No se adjuntan actas ni evidencias de reuniones.
 
 #### 5.2.4.2 Aspect Leaders and Collaborators
 
@@ -1508,7 +1508,7 @@ Los aportes históricos de los tres últimos integrantes se conservan como conti
 
 #### 5.2.4.3 Sprint Backlog 4
 
-Las estimaciones siguientes son referenciales para el refinamiento documental; no representan horas ejecutadas. Las tareas continúan T26–T35 y no alteran retrospectivamente la velocidad de Sprint 3.
+Las estimaciones siguientes corresponden al refinamiento documental; no representan horas ejecutadas. Las tareas continúan T26–T35 y no alteran retrospectivamente la velocidad de Sprint 3.
 
 | Historia / alcance | Tarea | Responsable técnico acreditado | Estimación | Resultado |
 |---|---|---|---:|---|

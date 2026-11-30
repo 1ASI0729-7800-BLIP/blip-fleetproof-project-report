@@ -35,9 +35,9 @@ Los Impact Maps relacionan el objetivo de reducir la dispersión de información
 
 | Orden | ID | Título | Story Points | Estado documentado |
 |---:|---|---|---:|---|
-| 1 | US01 | Presentación para flotas | 3 | Implementado históricamente en Landing Page; verificar publicación actual |
-| 2 | US02 | Beneficios para particulares | 2 | Implementado históricamente en Landing Page; verificar publicación actual |
-| 3 | US08 | Acceso y perfil | 5 | Implementado con datos de demostración; aceptación completa pendiente |
+| 1 | US01 | Presentación para flotas | 3 | Publicado; acceso y capturas responsive verificados el 29/11/2026 |
+| 2 | US02 | Beneficios para particulares | 2 | Publicado; acceso y capturas responsive verificados el 29/11/2026 |
+| 3 | US08 | Acceso y perfil | 5 | Autenticación JWT implementada y probada localmente; aceptación autónoma de perfil pendiente |
 | 4 | US03 | Consulta inicial por placa | 5 | Demostrada con Source Fixtures; fuentes oficiales no integradas |
 | 5 | US04 | Semáforo explicable | 5 | Visible en reportes; reglas y pruebas requieren trazabilidad final |
 | 6 | US10 | Crear una flota | 5 | Demostrado en sesión moderada; asignación autónoma pendiente |
@@ -59,6 +59,6 @@ Los Story Points representan estimación relativa, no horas ejecutadas ni acepta
 | Patricia Valdez (E5) coordina observaciones mediante mensajería. | Asignar responsables y conservar evidencia de cierre. | US12 | Abrir caso, asignar responsable, adjuntar evidencia, resolver y revisar historial. | Flujo completo pendiente de evidencia. |
 | Jorge Quispe (E6) revisa vehículos uno por uno. | Reducir registro manual repetitivo. | US06 | Importar CSV válido, informar errores y confirmar registros creados. | Implementación disponible; aceptación reproducible pendiente. |
 | Mei Lin Tanaka (E7) necesita detectar documentos vencidos o modificados. | Comparar estados y comunicar cambios. | US07, US11 | Comparar snapshots y registrar alerta con fecha y fuente. | Implementado con datos simulados. |
-| Arquitectura de integración | Consultar recursos mediante API documentada. | US05 | Ejecutar petición desde Postman/Swagger y registrar status y payload. | Endpoint inicial disponible en ramas del backend; capturas pendientes. |
+| Arquitectura de integración | Consultar recursos mediante API documentada. | US05 | Ejecutar petición desde Postman/Swagger y registrar status y payload. | Contrato público documentado y pruebas HTTP locales adjuntas en Anexo I; aceptación completa de US05 aún abierta. |
 
 Cada historia debe vincularse en el Sprint Backlog con tarea, responsable, rama, commit, Pull Request, resultado de prueba y evidencia. Un escenario redactado no equivale a una prueba aprobada.

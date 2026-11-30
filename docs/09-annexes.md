@@ -107,7 +107,7 @@ Las revisiones `COMMENTED` del bot son comentarios automatizados. En la muestra 
 
 | Criterio AV2 | Ubicación del informe | Evidencia disponible | Estado de subsanación |
 |---|---|---|---|
-| Sprint Backlog | 5.2.3.1–5.2.3.4 | T26–T35, 62 horas planificadas y tabla de trazabilidad | Enlaces recuperados. Trazabilidad actualizada en 5.2.3.3 y 5.2.4; estimaciones y planificación referenciales diferenciadas de ejecución. |
+| Sprint Backlog | 5.2.3.1–5.2.3.4 | T26–T35, 62 horas planificadas y tabla de trazabilidad | Enlaces recuperados. Trazabilidad actualizada en 5.2.3.3 y 5.2.4; estimaciones y planificación estimada diferenciadas de ejecución. |
 | Landing responsive | 5.2.1.5 y 5.2.1.7 | Capturas históricas y URL Netlify | Capturas locales y públicas a 390/768 px disponibles; en el frontend publicado se comprobó la pantalla de acceso, no todo el espacio autenticado. |
 | Frontend desplegado | 5.2.3.5 y 5.2.3.7 | Netlify, lectura histórica y configuración de integración documentada | Escritura local, recarga y persistencia MySQL verificadas en Anexo I; publicación actualizada por comprobar. |
 | API REST | 5.2.3.6 | Contratos, Swagger, capturas y PR backend #4, #7–#9 | 17 comprobaciones HTTP iniciales y 14 sobre MySQL; falta completar aceptación de todos los flujos y contrastar Swagger actual. |
@@ -158,18 +158,19 @@ La revisión de HTML y scripts de entrada no permitió confirmar la URL de Railw
 
 ## Anexo H. Checklist de evidencias por completar
 
-- [ ] Ejecutar un flujo con usuario autorizado desde Angular hasta Spring Boot, registrar entrada, petición, respuesta y resultado visible, y comprobar persistencia tras recargar. Incorporar en 5.2.3.5.
-- [ ] Ejecutar pruebas representativas de API con registros de prueba autorizados, incluyendo éxito, validación, acceso y recurso inexistente. Adjuntar payloads saneados y resultado esperado/obtenido en 5.2.3.6.
+- [x] Registrado el guardado visible de una incidencia desde el frontend y su recarga en el entorno local inicial; comprobada por separado la persistencia de incidencias mediante API y reinicio sobre MySQL. Capturas y resultados en Anexo I y 5.2.4.5. La comprobación equivalente en producción permanece abierta.
+- [x] Ejecutadas pruebas representativas de API: éxito, validación, acceso y recurso inexistente. Resultados esperados/obtenidos en local-http-qa-20261129.json y mysql-http-qa-20261129.json (Anexo I y 5.2.4.5); no certifican todos los flujos públicos.
 - [x] Acreditar persistencia MySQL local mediante acceso autorizado: esquema blip, escritura por API y conservación de incidencias después de reiniciar Spring Boot (29/11/2026, Anexo I). La captura de Workbench se incorpora en el Anexo I; la comprobación de Railway se mantiene por separado.
 - [x] Registrar pruebas responsive locales de landing y frontend: Brave/Chromium, 390 px sin desbordamiento horizontal y panel IoT a 768 px. Capturas y límites en Anexo I. No acredita ejecución física en teléfono.
 - [ ] Completar ejecución autónoma con participantes y revalidación de mejoras, incluyendo tareas, ayudas, resultado y nueva grabación. Añadir en 5.3.
 - [ ] Vincular cada hallazgo de Cristhian y Roxana con corrección, commit, prueba y resultado de revalidación. Conservar abiertos los cambios sin evidencia.
-- [x] Corregida la secuencia de Planning 3 con fecha/horario referenciales y separados de las fechas reales de commits. Se omite evidencia de reuniones en esta auditoría.
-- [x] Documentado el refinamiento de US08/US09/US11, responsabilidades T33–T35 y revisión T28, junto al backlog y trazabilidad de Sprint 4. Las estimaciones son referenciales.
+- [x] Corregida la secuencia de Planning 3 con fecha y horario estimados y separados de las fechas reales de commits. Se omite evidencia de reuniones en esta auditoría.
+- [x] Documentado el refinamiento de US08/US09/US11, responsabilidades T33–T35 y revisión T28, junto al backlog y trazabilidad de Sprint 4. Las horas corresponden a estimaciones de planificación.
 - [ ] Acreditar revisiones humanas con comentarios o aprobaciones reales. La revisión actual no encontró aprobaciones humanas formales en los PR muestreados.
 - [x] Verificados acceso público, decodificación completa y minutajes de ambos videos AV2. Añadida retrospectiva individual de continuidad; falta video del alcance IoT.
 - [x] Actualizados diagramas de implementación y esquema físico con MySQL e IoT. La revisión del PDF final queda registrada en la auditoría de exportación.
-- [ ] Incorporar URL exacta de carpeta de complementarios AV2 y prototipo navegable cuando el equipo identifique esos recursos. El informe conserva los enlaces individuales de videos.
+- [x] Complementarios audiovisuales disponibles en Drive mediante los enlaces individuales de About-the-Product, About-the-Team y validaciones incorporados al informe.
+- [ ] Incorporar el enlace del prototipo navegable si se requiere como evidencia distinta de la aplicación publicada.
 
 Las pruebas que requieran escritura en la aplicación pública, cuentas, MySQL o intervención de participantes deben realizarse con acceso autorizado y registrarse con su fecha real. Su ausencia de evidencia no determina por sí sola que la funcionalidad falle.
 
