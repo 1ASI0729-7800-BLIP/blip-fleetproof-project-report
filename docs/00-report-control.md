@@ -7,6 +7,7 @@
 | 0.3.0 | 2026-10-06 | Reyes Limo, Sebastian | Documentación de Sprint 2, 19 capturas y colaboración; actualización de conclusiones, anexos, workplan y estados para TB1. Revisión final de entrega pendiente. |
 | 0.4.0 | 2026-11-12 | Equipo BLIP | Integración de las correcciones de los capítulos I–V, actualización del stack a Angular y Spring Boot, incorporación de trazabilidad de requisitos, seis bounded contexts del frontend y validaciones moderadas de Sprint 3. |
 | 0.4.1 | 2026-11-12 | Quintanilla Pozo, Gonzalo Samuel | Revisión transversal del README, Student Outcome, Sprint 3, conclusiones, anexos, workplan y control de calidad; alineación del estado documentado con los repositorios actuales. |
+| 0.4.2 | 2026-11-29 | Reyes Limo, Sebastian | Subsanación AV2: evidencias individuales de Sprint 1–3, capturas responsive, evidencia de MySQL Workbench y comprobación de persistencia local. |
 
 ## Subsanación documental local — 29/11/2026
 

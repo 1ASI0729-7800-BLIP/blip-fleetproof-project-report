@@ -160,15 +160,74 @@ La revisión de HTML y scripts de entrada no permitió confirmar la URL de Railw
 
 - [ ] Ejecutar un flujo con usuario autorizado desde Angular hasta Spring Boot, registrar entrada, petición, respuesta y resultado visible, y comprobar persistencia tras recargar. Incorporar en 5.2.3.5.
 - [ ] Ejecutar pruebas representativas de API con registros de prueba autorizados, incluyendo éxito, validación, acceso y recurso inexistente. Adjuntar payloads saneados y resultado esperado/obtenido en 5.2.3.6.
-- [ ] Acreditar persistencia MySQL mediante acceso autorizado o evidencia del responsable de Railway. Añadir en 5.2.3.7.
-- [ ] Registrar pruebas responsive de landing y frontend con resolución, navegador, captura y resultado. Vincular con 5.2.1.5 y 5.2.3.5.
+- [x] Acreditar persistencia MySQL local mediante acceso autorizado: esquema blip, escritura por API y conservación de incidencias después de reiniciar Spring Boot (29/11/2026, Anexo I). La captura de Workbench se incorpora en el Anexo I; la comprobación de Railway se mantiene por separado.
+- [x] Registrar pruebas responsive locales de landing y frontend: Brave/Chromium, 390 px sin desbordamiento horizontal y panel IoT a 768 px. Capturas y límites en Anexo I. No acredita ejecución física en teléfono.
 - [ ] Completar ejecución autónoma con participantes y revalidación de mejoras, incluyendo tareas, ayudas, resultado y nueva grabación. Añadir en 5.3.
 - [ ] Vincular cada hallazgo de Cristhian y Roxana con corrección, commit, prueba y resultado de revalidación. Conservar abiertos los cambios sin evidencia.
 - [ ] Confirmar la fecha de Sprint Planning 3. El informe registra 12/11/2026 a las 6:00 PM, mientras existen commits del sprint desde el 11/11/2026. Aclarar si fue planificación inicial o una reunión de seguimiento.
-- [ ] Confirmar planificación de US08, US09 y US11, responsables de T33–T35 y ajuste justificado de T28. Completar backlog sin modificar retrospectivamente horas ejecutadas ni aceptación.
+- [ ] Ratificar con el equipo el plan de subsanación añadido en 5.2.3.3: US08, US09 y US11, responsables de T33–T35 y revisión de T28. La propuesta no modifica retrospectivamente horas ejecutadas ni aceptación.
 - [ ] Acreditar revisiones humanas con comentarios o aprobaciones reales. La revisión actual no encontró aprobaciones humanas formales en los PR muestreados.
 - [ ] Verificar reproducción completa, permisos y minutaje de ambos videos. Completar aportes, obstáculos, aprendizajes y compromisos individuales en retrospectiva.
 - [ ] Revisar texto incrustado en diagramas y figuras para contrastar PostgreSQL objetivo y MySQL de AV2, y comprobar NRC en PDF y metadatos exportados.
 - [ ] Incorporar URL exacta de carpeta de complementarios AV2 y prototipo navegable cuando el equipo identifique esos recursos. El informe conserva los enlaces individuales de videos.
 
 Las pruebas que requieran escritura en la aplicación pública, cuentas, MySQL o intervención de participantes deben realizarse con acceso autorizado y registrarse con su fecha real. Su ausencia de evidencia no determina por sí sola que la funcionalidad falle.
+
+
+## Anexo I. Verificación local de subsanaciones — 29/11/2026
+
+Estas evidencias corresponden al trabajo posterior a AV2. No acreditan retrospectivamente la ejecución del Sprint 3 ni un despliegue de producción.
+
+| Verificación | Resultado observado | Límite |
+|---|---|---|
+| Incidencia manual | Creada desde el formulario de Angular y visible después de recargar. No se registraron errores de consola durante la comprobación. | Base H2 temporal de QA; no acredita persistencia MySQL. |
+| API e aislamiento | 17 comprobaciones HTTP satisfactorias: creación de usuarios, vehículos, casos, dispositivos y lecturas; acceso a vehículo y dispositivo de otra cuenta rechazado con 403, falta de token con 401, vehículo inexistente con 404 y fecha obligatoria ausente con 400. [Registro saneado](assets/chapter-5/subsanacion-20261129/local-http-qa-20261129.json). | Entorno local. |
+| Telemetría | Se retiraron subtítulo técnico y etiquetas visibles `SIMULATED`; no se añadió texto de sustitución. | Los metadatos del contrato se conservan. |
+| IoT Mobile | Aplicación independiente en el repositorio Iot-Blip; inicio de sesión, vehículo del usuario, límites, sensores y transmisión periódica. | Falta prueba de sensores en teléfono físico y despliegue autorizado. |
+| Responsive | Capturas de landing, panel IoT e incidencias a anchura móvil de 390 px. | Evidencia local del navegador; no sustituye prueba en hardware físico. |
+| Pruebas automatizadas | Backend: 11 tests sin fallos. IoT Mobile: 10 tests sin fallos, incluyendo aislamiento, interrupción, no solapamiento, 401 y no divulgación del token a otro origen. Frontend e IoT Mobile pasan lint y compilación. | Base de tests H2 y navegador headless. |
+| MySQL | Conexión JDBC a `blip` verificada. Las 11 tablas fueron creadas desde los mappings actuales. Las incidencias con IDs 1 y 2 permanecen después de reiniciar Spring Boot; 14 comprobaciones de API sobre MySQL satisfactorias. | Entorno local, con captura de Workbench. No acredita persistencia de Railway. |
+
+![Incidencia guardada después de recargar](assets/chapter-5/subsanacion-20261129/incidencia-guardada.jpg)
+
+**Incidencia manual.** La incidencia «Inspección de batería» permanece visible tras recargar la aplicación local.
+
+![Panel IoT sin etiquetas de prueba](assets/chapter-5/subsanacion-20261129/iot-desktop.jpg)
+
+**Panel IoT.** Métricas y unidades sin subtítulo técnico ni etiquetas de simulación.
+
+![IoT en pantalla móvil](assets/chapter-5/subsanacion-20261129/iot-mobile.jpg)
+
+**Responsive del panel IoT.** Vista móvil de 390 px.
+
+![Incidencias en pantalla móvil](assets/chapter-5/subsanacion-20261129/incidencias-mobile.jpg)
+
+**Responsive de incidencias.** Vista móvil de 390 px.
+
+![Landing en escritorio](assets/chapter-5/subsanacion-20261129/landing-desktop.jpg)
+
+![Landing en pantalla móvil](assets/chapter-5/subsanacion-20261129/landing-mobile.jpg)
+
+**Responsive de la landing.** Vista de escritorio y vista móvil de 390 px.
+
+![Aplicación IoT independiente](assets/chapter-5/subsanacion-20261129/iot-device-mobile.jpg)
+
+**IoT Mobile.** Aplicación independiente con el vehículo de la cuenta autenticada. Esta captura no acredita transmisión de sensores físicos.
+
+![Panel IoT en tablet](assets/chapter-5/subsanacion-20261129/iot-tablet.jpg)
+
+**Responsive de tablet.** Panel a 768 px, sin desbordamiento horizontal después de ajustar el flujo visual.
+
+### Comprobación adicional con MySQL local
+
+El 29/11/2026 se verificó el acceso autorizado y se sustituyó la base H2 temporal del proceso local por MySQL. Se registraron usuarios, vehículos, dispositivos, lecturas e incidencias mediante la API y se comprobó el aislamiento entre cuentas. Tras reiniciar Spring Boot, los IDs de incidencias [1, 2] permanecieron sin cambios. Las credenciales no forman parte de las evidencias.
+
+- [Resultados de 14 comprobaciones HTTP sobre MySQL](assets/chapter-5/subsanacion-20261129/mysql-http-qa-20261129.json).
+- [Resultado de persistencia después del reinicio](assets/chapter-5/subsanacion-20261129/mysql-persistence-20261129.json).
+- [Tablas reales agrupadas por bounded context](assets/chapter-5/subsanacion-20261129/mysql-context-tables-20261129.tsv).
+
+La captura nativa de Workbench complementa los registros técnicos anteriores y muestra la conexión local activa, el esquema `blip`, sus tablas y el resultado de la consulta por bounded context.
+
+![Esquema blip y tablas por bounded context en MySQL Workbench](assets/chapter-5/subsanacion-20261129/mysql-workbench-blip-contexts.png)
+
+**Evidencia MySQL local — 29/11/2026.** Captura directa de Workbench conectado a `127.0.0.1:3306`: esquema `blip`, 11 tablas y consulta que agrupa las tablas de los seis contextos originales y Vehicle Telemetry. La agrupación expresa la correspondencia con los módulos del backend; no representa bases de datos independientes por contexto.

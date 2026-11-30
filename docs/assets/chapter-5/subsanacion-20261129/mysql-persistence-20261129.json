@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "database": "blip",
+  "engine": "MySQL",
+  "cases_before_restart": [
+    1,
+    2
+  ],
+  "cases_after_restart": [
+    1,
+    2
+  ],
+  "backend_restart_persistence": "PASS",
+  "bounded_context_tables": [
+    "bounded_context\tTABLE_NAME",
+    "Fleet Management\tcase_activities",
+    "Fleet Management\tfleets",
+    "Fleet Management\tresolution_cases",
+    "Report Management\tvehicle_reports",
+    "Subscription Management\tsubscriptions",
+    "User Management\tusers",
+    "Vehicle Information\tvehicles",
+    "Vehicle Monitoring\talerts",
+    "Vehicle Monitoring\tmonitoring",
+    "Vehicle Telemetry\ttelemetry_devices",
+    "Vehicle Telemetry\ttelemetry_readings"
+  ]
+}

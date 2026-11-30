@@ -1,0 +1,119 @@
+{
+  "environment": "Local, temporary H2 QA database. MySQL runtime connection not yet verified.",
+  "results": [
+    {
+      "method": "POST",
+      "path": "/users",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "POST",
+      "path": "/vehicles",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "POST",
+      "path": "/users",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "POST",
+      "path": "/vehicles",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "POST",
+      "path": "/cases",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "GET",
+      "path": "/cases",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/vehicles/1",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "method": "POST",
+      "path": "/telemetry-devices",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "POST",
+      "path": "/telemetry-readings",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "GET",
+      "path": "/telemetry-readings",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "POST",
+      "path": "/telemetry-devices",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "POST",
+      "path": "/telemetry-readings",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "method": "GET",
+      "path": "/telemetry-readings",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/telemetry-devices?vehicleId=1",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "method": "GET",
+      "path": "/vehicles",
+      "status": 401,
+      "expected": 401
+    },
+    {
+      "method": "GET",
+      "path": "/vehicles/999999999",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "method": "POST",
+      "path": "/cases",
+      "status": 400,
+      "expected": 400,
+      "payload": {
+        "userId": 1,
+        "vehicleId": 1,
+        "reportId": null,
+        "findingId": "",
+        "title": "Required date verification",
+        "responsible": "Operator",
+        "dueDate": "",
+        "status": "open",
+        "evidence": "",
+        "notes": ""
+      }
+    }
+  ]
+}
