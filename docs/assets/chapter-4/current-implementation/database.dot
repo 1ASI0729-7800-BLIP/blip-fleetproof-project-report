@@ -1,4 +1,4 @@
-digraph G { rankdir=LR; graph [fontname="Arial", bgcolor="white", pad="0.3", nodesep="0.45", ranksep="0.6"]; node [shape=box, style="rounded,filled", fillcolor="#eef7f8", color="#087f8c", fontname="Arial", fontsize=12, margin="0.18"]; edge [fontname="Arial", fontsize=10, color="#52677b"];
+digraph G { rankdir=TB; graph [fontname="Arial", bgcolor="white", pad="0.3", nodesep="0.45", ranksep="0.6"]; node [shape=box, style="rounded,filled", fillcolor="#eef7f8", color="#087f8c", fontname="Arial", fontsize=12, margin="0.18"]; edge [fontname="Arial", fontsize=10, color="#52677b"];
 node [shape=record];
 users [label="{users|id BIGINT PK|email UNIQUE|account_type}"];
 subscriptions [label="{subscriptions|id BIGINT PK|user_id|plan / status / vehicle_limit}"];
