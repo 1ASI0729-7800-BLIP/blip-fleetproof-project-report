@@ -1,24 +1,18 @@
-<div align="center">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" alt="Universidad Peruana de Ciencias Aplicadas" width="90">
-
-## Universidad Peruana de Ciencias Aplicadas
-
-### Facultad de Ingeniería — Carrera de Ingeniería de Software
-
-# Desarrollo de Aplicaciones Open Source
-
-**Código del curso:** 1ASI0729<br>
-**NRC:** 7800<br>
-**Docente:** Robles Fernández, Iván<br>
-**Periodo académico:** 202620
-
-# BLIP — FleetProof
-
-## Informe del Trabajo Final
-
-**Última actualización:** noviembre de 2026
-
+<div class="report-cover" align="center">
+<img src="docs/assets/cover/upc-logo.png" alt="Universidad Peruana de Ciencias Aplicadas" width="90">
+<p>Universidad Peruana de Ciencias Aplicadas<br>Carrera de Ingeniería de Software</p>
+<p><strong>1ASI0729<br>Desarrollo de Aplicaciones Open Source</strong><br>NRC<br><strong>7800</strong></p>
+<p><strong>Informe del Trabajo Final</strong><br>Docente<br><strong>Robles Fernández, Iván</strong><br>Equipo<br><strong>BLIP</strong><br>Proyecto<br><strong>FleetProof</strong><br><strong>Integrantes</strong></p>
+<table class="cover-members" align="center">
+<thead><tr><th>Código</th><th>Apellidos y Nombres</th></tr></thead>
+<tbody>
+<tr><td>U202311656</td><td>Reyes Limo, Sebastian</td></tr>
+<tr><td>U202315007</td><td>Quintanilla Pozo, Gonzalo Samuel</td></tr>
+<tr><td>U202311464</td><td>Gómez De La Torre, Rodrigo</td></tr>
+<tr><td>U202316049</td><td>Morales Yapuchura, Jefferson Bayron</td></tr>
+<tr><td>U202314216</td><td>Gorbeña Vargas, Eduardo Alexander</td></tr>
+</tbody></table>
+<p><strong>Período 202620<br>Noviembre 2026</strong></p>
 </div>
 
 ---
@@ -45,7 +39,7 @@ La propuesta no debe confundirse con una fuente oficial ni con una certificació
 
 ## Alcance funcional
 
-El diseño de dominio contempla seis bounded contexts:
+El diseño original contempla seis bounded contexts; Sprint 4 incorpora Vehicle Telemetry:
 
 | Bounded Context | Responsabilidad |
 |---|---|
@@ -55,8 +49,9 @@ El diseño de dominio contempla seis bounded contexts:
 | Fleet Management | Organización de flotas, importación CSV y casos de resolución |
 | Report Management | Reportes vehiculares, fuentes, hallazgos, riesgo y comparación histórica |
 | Vehicle Monitoring | Ciclos de monitoreo, detección de cambios y alertas |
+| Vehicle Telemetry | Dispositivos, lecturas, umbrales y anomalías IoT |
 
-El frontend contiene actualmente los seis módulos anteriores y el módulo transversal `shared`. La existencia de una pantalla o módulo no acredita por sí sola que todos sus criterios de aceptación hayan sido validados.
+El frontend administrativo contiene los seis módulos originales, Vehicle Telemetry y el módulo transversal `shared`. IoT Mobile es una aplicación Angular independiente que consume el mismo backend. La existencia de una pantalla o módulo no acredita por sí sola que todos sus criterios de aceptación hayan sido validados.
 
 ## Arquitectura y tecnologías
 
@@ -67,7 +62,7 @@ El frontend contiene actualmente los seis módulos anteriores y el módulo trans
 | API simulada | JSON Server con datos de demostración |
 | Backend de AV2 | Java 21 LTS, Spring Boot, Spring Web MVC y Spring Data JPA. El cambio desde Java 25 consta en el [commit f68bf14](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/f68bf1454a7816af21f96af61f516f67ac818170). |
 | Documentación de API | OpenAPI mediante Swagger UI |
-| Persistencia de AV2 | MySQL en Railway y H2 para desarrollo local, según la configuración documentada en el capítulo V. |
+| Persistencia de AV2 | MySQL para desarrollo local y configuración de producción; H2 únicamente para pruebas automatizadas. La persistencia local se comprobó con escritura y reinicio de Spring Boot. |
 | Arquitectura | Monolito modular organizado con Domain-Driven Design y bounded contexts |
 
 Los diagramas de arquitectura del Capítulo IV representan el diseño objetivo. La API simulada, los conectores oficiales, pagos, notificaciones, tareas programadas y persistencia de producción deben distinguirse de las funcionalidades efectivamente implementadas y verificadas.
@@ -177,3 +172,9 @@ Esta clasificación evita presentar funcionalidades diseñadas o simuladas como 
 ## Subsanación documental AV2
 
 La revisión local del 29/11/2026 incorpora [evidencia individual de GitHub y matriz de seguimiento](docs/09-annexes.md#anexo-g-subsanación-documental-y-evidencia-github-de-av2). Las [pruebas y accesos pendientes](docs/09-annexes.md#anexo-h-checklist-de-evidencias-por-completar) conservan su estado hasta contar con resultados verificables.
+
+## Entrega final — Sprint 4
+
+La sección [5.2.4](docs/06-chapter-5-implementation-validation-deployment.md#524-sprint-4) reúne planificación, backlog, cambios, pruebas y retrospectiva del alcance IoT, autenticación e incidencias. Las evidencias distinguen la ejecución local de los despliegues históricos.
+
+Releases de entrega: [informe v4.0.0](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/releases/tag/v4.0.0), [frontend v4.0.0](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/releases/tag/v4.0.0) y [backend v4.0.0](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/releases/tag/v4.0.0).

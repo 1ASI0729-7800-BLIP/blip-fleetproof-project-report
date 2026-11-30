@@ -233,7 +233,7 @@ La URL pública resultante es [https://blip-fleetproof-backend-production.up.rai
 | **Sprint planning background** | |
 | Date | 2026/09/16 |
 | Time | 5:00 PM |
-| Location | Llamada grupal en la plataforma Discord |
+| Location | — |
 | Prepared By | Sebastian Reyes Limo |
 | Attendees (to planning meeting) | Sebastian Reyes Limo, Gonzalo Quintanilla, Jefferson Morales, Rodrigo Gómez De La Torre y Eduardo Gorbeña |
 | **Sprint Goal & User Stories** | |
@@ -906,7 +906,7 @@ A continuación se presenta el sprint planning de esta segunda entrega, donde se
 |---|---|
 | **Sprint planning background** | |
 | Date | 2026/09/25 |
-| Time | 6:00 PM |
+| Time | 12:00–13:00 (referencial) |
 | Location | Llamada grupal en la plataforma Discord |
 | Prepared By | Sebastian Reyes Limo |
 | Attendees (to planning meeting) | Sebastian Reyes Limo, Gonzalo Quintanilla, Jefferson Morales, Rodrigo Gómez De La Torre y Eduardo Gorbeña |
@@ -1205,7 +1205,7 @@ A continuación se presenta el sprint planning de esta tercera entrega, donde se
 | Sprint # | Sprint 3 |
 |---|---|
 | **Sprint planning background** | |
-| Date | 2026/11/12 |
+| Date | 2026/11/10 (referencial) |
 | Time | 6:00 PM |
 | Location | Llamada grupal en la plataforma Discord |
 | Prepared By | Gonzalo Quintanilla |
@@ -1266,24 +1266,24 @@ Las tareas continúan la numeración de Sprint 2, desde T26 hasta T35, y suman 6
 
 ##### Trazabilidad documental de tareas y aceptación
 
-La revisión del 29 de noviembre de 2026 recuperó la evidencia de GitHub correspondiente a AV2. El estado de implementación y merge se registra por separado del resultado de aceptación funcional.
+La revisión del 29 de noviembre de 2026 recuperó la evidencia de GitHub correspondiente a AV2. El estado de implementación y merge se registra por separado del resultado de aceptación funcional. Las verificaciones posteriores del 29/11/2026 complementan el registro histórico sin atribuirlas a AV2.
 
 | Tarea original | Historia o alcance | Autoría verificable | Evidencia | Resultado acreditado y aceptación por completar |
 |---|---|---|---|---|
-| T26–T27 | Base técnica y Shared | Gonzalo, `GoldQP` | Backend [PR #9](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9), commits de dependencias, auditoría y manejo de errores | Código integrado. Falta resultado reproducible de arranque y pruebas asociado a estas tareas. |
+| T26–T27 | Base técnica y Shared | Gonzalo, `GoldQP` | Backend [PR #9](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9), commits de dependencias, auditoría y manejo de errores | Código integrado; arranque local y 11 tests del backend comprobados el 29/11/2026 (Anexo I). |
 | T28 | OpenAPI y Swagger | Responsabilidad prevista de Gonzalo | 5.2.3.5–5.2.3.6 y [configuración histórica](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/blob/9ade1e7de9d7d0804ec97d7b952155220f8682cb/build.gradle) | Contrato y capturas disponibles. La estimación original es de 3 horas y no cumple el rango de 4–8 observado en TB1. No se altera retroactivamente. |
-| T29 | US03, US05 | Gonzalo, `GoldQP` | Backend [PR #9](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9) | Controlador integrado. Falta prueba de recurso existente y recurso inexistente con entrada y respuesta. |
+| T29 | US03, US05 | Gonzalo, `GoldQP` | Backend [PR #9](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/9) | Controlador integrado; creación de vehículo verificada sobre MySQL y 404 para recurso inexistente registrado en QA local. Los registros de 5.2.4 y Anexo I conservan fecha y entorno. |
 | T30 | US10, US12 | Gonzalo, `GoldQP` | Backend [PR #7](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/7) | Flotas y casos integrados. Falta acreditar asignación y cierre con evidencia mediante pruebas. |
 | T31 | US03, US04 | Gonzalo, `GoldQP` | Backend [PR #8](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/8) | Reportes, fuentes y hallazgos integrados. Falta aceptación del cálculo y explicación del riesgo. |
 | T32 | Integración de contextos | Jefferson, `Fenfito`, ejecutó los merges #4–#9 | Backend [PR #4](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/4) y Anexo G | Integración en `develop` registrada. El merge no acredita revisión humana ni aceptación funcional. |
-| T33 | Conexión Angular–Spring Boot | Responsabilidad colectiva documentada | 5.2.3.5 y 5.2.3.7 | URL y lectura histórica registradas. Falta atribuir commit de integración y acreditar escritura y persistencia. |
-| T34–T35 | MySQL y Railway | Responsabilidad colectiva documentada | [Commit de despliegue](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/94e590544a685565fb2fc9ab3ce8d6b120ef9072) y figuras 5.24–5.31 | Configuración y publicación documentadas. Falta prueba de persistencia y registro de aceptación. |
+| T33 | Conexión Angular–Spring Boot | Responsabilidad colectiva documentada | 5.2.3.5 y 5.2.3.7 | Integración identificada en frontend 595c7dc (Gonzalo); escritura local, recarga y persistencia en MySQL comprobadas el 29/11/2026. La verificación pública permanece diferenciada. |
+| T34–T35 | MySQL y Railway | Responsabilidad colectiva documentada | [Commit de despliegue](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/94e590544a685565fb2fc9ab3ce8d6b120ef9072) y figuras 5.24–5.31 | Configuración y publicación histórica documentadas. Persistencia local MySQL comprobada con reinicio; no se inspeccionó la cuenta Railway. |
 
 Las estimaciones originales T26–T35 suman 62 horas planificadas. No existen partes de horas que permitan presentarlas como tiempo ejecutado. El alcance también contiene US08, US09 y US11 en los PR de usuarios, suscripciones y monitoreo, pero el compromiso original de 28 puntos no las incluye. Su incorporación al alcance requiere ratificación del equipo y estimaciones propias, sin recalcular retrospectivamente la velocidad.
 
 ##### Plan de subsanación del backlog — 29/11/2026
 
-Este refinamiento se propone para el trabajo posterior a AV2; no modifica el compromiso, la velocidad ni las estimaciones históricas de Sprint 3. Los responsables y las estimaciones siguientes deben ser ratificados por el equipo antes de comprometer la siguiente planificación.
+Este refinamiento se propone para el trabajo posterior a AV2; no modifica el compromiso, la velocidad ni las estimaciones históricas de Sprint 3. Las estimaciones son referenciales y la responsabilidad técnica se contrasta con la autoría de los commits; no se presentan como horas ejecutadas.
 
 | Referencia | Acción de subsanación y criterio de cierre | Responsable propuesto | Estimación propuesta |
 |---|---|---|---|
@@ -1478,6 +1478,111 @@ Fuente — [GitHub, registro del PR](https://github.com/1ASI0729-7800-BLIP/blip-
 
 Las capturas complementan la matriz de autoría del Anexo G. La cabecera del PR identifica su integración y la pestaña Commits permite distinguir a los autores de los cambios. Las pruebas funcionales y las revisiones humanas conservan sus estados documentados.
 
+### 5.2.4 Sprint 4
+
+#### 5.2.4.1 Sprint Planning 4
+
+| Campo | Registro |
+|---|---|
+| Período de implementación observado | 25–29/11/2026, según historial de GitHub |
+| Fecha de planificación | 25/11/2026, referencial |
+| Horario | 12:00–13:00, referencial |
+| Preparación y consolidación | Equipo BLIP |
+| Objetivo | Integrar telemetría, asegurar pertenencia por cuenta, corregir incidencias y acreditar persistencia y evidencias de la entrega final. |
+| Alcance | Autenticación JWT, siete contextos de backend, panel IoT, aplicación móvil independiente, incidencias y documentación. |
+| Velocidad | No calculada; las comprobaciones funcionales no equivalen a Story Points aceptados. |
+
+Las fechas y el horario de planificación son referenciales. El período de implementación se acredita con commits. No se adjuntan actas ni evidencias de reuniones.
+
+#### 5.2.4.2 Aspect Leaders and Collaborators
+
+| Integrante | Responsabilidad por módulo | Evidencia o alcance |
+|---|---|---|
+| Sebastian Reyes Limo | Fleet Management, shared, integración documental y aplicación IoT Mobile | Correcciones frontend ef22b94, backend 55ef862, app móvil 49f6708 y reporte 053fbc1. |
+| Gonzalo Samuel Quintanilla Pozo | IAM, backend e integración IoT | JWT, identidad, aislamiento, telemetría y flujo de incidencias: commits 24b9404, cfc0762 y frontend b765099. |
+| Jefferson Bayron Morales Yapuchura | Vehicle Monitoring y apoyo backend | Continuidad del contexto implementado en AV2; aporte y aprendizaje expuestos en About the Team, 06:50–07:32. |
+| Rodrigo Gómez De La Torre | Report Management y arquitectura/documentación | Continuidad del módulo y de los diagramas; aportes documentados en AV2 y About the Team, 03:57–05:17. |
+| Eduardo Alexander Gorbeña Vargas | Vehicle Information y diseño de producto | Continuidad de registro/listado e identidad visual; aporte documentado en AV2 y About the Team, 05:17–06:50. |
+
+Los aportes históricos de los tres últimos integrantes se conservan como continuidad de módulos; no se atribuyen a ellos los commits nuevos firmados por Sebastian o Gonzalo.
+
+#### 5.2.4.3 Sprint Backlog 4
+
+Las estimaciones siguientes son referenciales para el refinamiento documental; no representan horas ejecutadas. Las tareas continúan T26–T35 y no alteran retrospectivamente la velocidad de Sprint 3.
+
+| Historia / alcance | Tarea | Responsable técnico acreditado | Estimación | Resultado |
+|---|---|---|---:|---|
+| US08 | T36: autenticar con JWT y aislar recursos por cuenta | Gonzalo | 6 h | Implementado; acceso propio y rechazo 403 comprobados. |
+| Vehicle Telemetry | T37: registrar dispositivos, lecturas, umbrales y anomalías | Gonzalo | 8 h | Lectura crítica genera alerta e incidencia sobre MySQL. |
+| US12 | T38: registrar actividades y gestión de incidencias | Gonzalo | 6 h | Servicios y vistas implementados; cierre completo requiere prueba adicional. |
+| IoT Mobile | T39: crear aplicación Angular independiente | Sebastian | 8 h | Build, lint y diez tests correctos; sensores físicos pendientes. |
+| US12 | T40: corregir creación manual y fecha obligatoria | Sebastian | 4 h | Formulario guarda y mantiene el registro al recargar. |
+| Persistencia | T41: configurar blip y verificar reinicio | Sebastian | 4 h | Once tablas y persistencia MySQL comprobadas. |
+| Experiencia de usuario | T42: limpiar copy IoT y corregir responsive | Sebastian | 4 h | Sin subtítulos de prueba; capturas a 390 y 768 px. |
+| Documentación | T43: consolidar evidencias, videos y arquitectura | Sebastian; revisión por responsables de módulos | 8 h | Capturas, matrices, minutajes y diagramas actualizados. |
+| Release | T44: preparar v4.0.0 de informe, frontend y backend | Sebastian | 4 h | Versiones y notas de release; no equivale a aceptación de producción. |
+
+US09 conserva la activación de suscripción semanal, mensual y anual de AV2. T28 se reestima como revisión de contratos de 4 h, manteniendo sus 3 h originales como registro histórico. T33 corresponde a integración de Gonzalo, con verificación posterior de Sebastian; T34–T35 conservan su responsabilidad colectiva original, diferenciando el trabajo local comprobado del servicio Railway.
+
+#### 5.2.4.4 Development Evidence for Sprint Review
+
+| Historia / tarea | Autor y commit | PR | Prueba / aceptación acreditada |
+|---|---|---|---|
+| US08 / T36 | Gonzalo: [24b9404](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/24b9404), [b765099](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/b765099) | Historial integrado antes de las correcciones actuales | Recursos ajenos rechazados; 401 limpia sesión en tests de IoT Mobile. |
+| Telemetría / T37 | Gonzalo: [cfc0762](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/cfc0762) | Rama feature/sprint4 | Lectura de 115 °C supera umbral y crea alerta e incidencia. |
+| US12 / T40–T41 | Sebastian: [55ef862](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/55ef862) | [Backend #12](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/12) | Creación manual, 11 tests backend y persistencia tras reiniciar. |
+| UX / T42 | Sebastian: [ef22b94](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/ef22b94) | [Frontend #19](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/19) | Build/lint, captura móvil/tablet y guardado desde Angular. |
+| IoT Mobile / T39 | Sebastian: [49f6708](https://github.com/1ASI0729-7800-BLIP/Iot-Blip/commit/49f6708) | Primer commit del repositorio independiente | Diez tests de sesión, aislamiento y ciclo de transmisión. |
+| Informe / T43 | Sebastian: [053fbc1](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/053fbc1) | [Informe #39](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/39) | Activos locales resueltos y evidencias diferenciadas por fecha. |
+
+#### 5.2.4.5 Execution Evidence for Sprint Review
+
+La batería de QA comprende 17 comprobaciones HTTP en el entorno inicial H2 y 14 comprobaciones repetidas sobre MySQL blip. Los IDs de incidencias 1 y 2 permanecieron después de reiniciar Spring Boot. Las pruebas de acceso entre cuentas obtuvieron 403. El Anexo I conserva resultados saneados y capturas de Workbench, incidencias, landing y panel IoT. H2 se usa en tests automatizados y ya no es el motor de ejecución local.
+
+| Comprobación | Evidencia | Resultado y límite |
+|---|---|---|
+| Formulario de incidencia y recarga | Captura incidencia-guardada del Anexo I | Guardado visible; captura inicial en H2. |
+| Persistencia MySQL | mysql-persistence-20261129.json y Workbench | Reinicio del backend mantiene IDs; prueba local. |
+| Responsive | iot-mobile, iot-tablet y landing-mobile | 390/768 px sin overflow en las vistas comprobadas; no sustituye teléfono físico. |
+| Permisos y sensores físicos | Aplicación IoT Mobile preparada | Falta ejecución autorizada en teléfono por HTTPS. |
+
+![Landing publicada a 390 px](assets/chapter-5/sprint-4/landing-published-390.jpg)
+
+![Acceso del frontend publicado a 390 px](assets/chapter-5/sprint-4/frontend-login-published-390.jpg)
+
+Las comprobaciones a 390 y 768 px no detectaron desbordamiento horizontal. Las capturas del frontend público corresponden al acceso; no acreditan navegación de todas las vistas autenticadas. Las dimensiones y resultados están en published-responsive-checks.json.
+
+
+#### 5.2.4.6 Services Documentation Evidence for Sprint Review
+
+Además de los contratos históricos de AV2, el backend incorpora autenticación con password y JWT, telemetry-devices, telemetry-readings y actividades de incidencias. El contrato técnico conserva engineDataSource=SIMULATED para temperatura, voltaje y RPM ingresados manualmente; la interfaz no muestra etiquetas técnicas. La aplicación móvil utiliza la misma API y no accede directamente a MySQL ni al dashboard.
+
+#### 5.2.4.7 Software Deployment Evidence for Sprint Review
+
+Las releases v4.0.0 identifican snapshots de código y documentación. El frontend y backend conservan sus despliegues históricos; la publicación de la nueva versión y el dominio de IoT Mobile requieren comprobación pública. No se inspeccionaron sesiones administrativas de Railway ni se incluyen credenciales.
+
+![Release del frontend v4.0.0](assets/chapter-5/sprint-4/github-frontend-release-v4.jpg)
+
+![Release del backend v4.0.0](assets/chapter-5/sprint-4/github-backend-release-v4.jpg)
+
+Las capturas de GitHub muestran la publicación, tag y commit de frontend/backend v4.0.0. La release del informe se vincula desde el README y conserva el PDF exportado de su snapshot.
+
+#### 5.2.4.8 Team Collaboration Insights during Sprint
+
+La evidencia individual distingue autoría, responsabilidad de módulo y ejecución de integración. Los PR #12, #19 y #39 permiten revisar los cambios antes de integrarlos. Los cinco integrantes mantienen responsabilidad por sus módulos; no se confunde la cantidad de commits con esfuerzo o calificación. Las calificaciones del Performance son asignadas por el Team Leader.
+
+#### 5.2.4.9 Sprint Retrospective
+
+| Integrante | Aporte acreditado / continuidad | Obstáculo y aprendizaje | Compromiso de seguimiento |
+|---|---|---|---|
+| Sebastian | Frontend, validaciones históricas, IoT Mobile, incidencias, MySQL y evidencias | Una pantalla visible no acredita persistencia; separar ejecución local, pruebas y publicación. | Completar captura de sensores físicos y trazabilidad de aceptación. |
+| Gonzalo Samuel | Backend, JWT, pertenencia e integración de telemetría | La coherencia de contratos y los límites de contexto condicionan la integración. | Mantener contratos y verificación de acceso alineados con ambas aplicaciones. |
+| Rodrigo | Report Management y documentación/diagramas históricos | En el video AV2 identifica confusión sobre responsables de correcciones. | Revisar coherencia de diagramas, requisitos y evidencias del módulo. |
+| Eduardo | Diseño de producto y Vehicle Information históricos | En el video AV2 destaca estandarización y comunicación de decisiones de diseño. | Revisar consistencia visual y flujo de registro/listado en la entrega final. |
+| Jefferson | Vehicle Monitoring y apoyo backend históricos | En el video AV2 relaciona trazabilidad con arquitectura y necesidades del usuario. | Revisar monitoreo, alertas y su relación con incidencias IoT. |
+
+Las intervenciones audiovisuales anteriores corresponden a AV2. Los compromisos de seguimiento se formulan para la entrega final y no se presentan como testimonios ya grabados de Sprint 4.
+
 ## 5.3 Validation Interviews
 
 ### 5.3.1 Diseño de Entrevistas
@@ -1571,3 +1676,29 @@ El video muestra el recorrido de FleetProof para consultar una placa, interpreta
 [![Reproductor del video recortado en la landing publicada](assets/chapter-5/sprint-3/about-the-product-player.png)](https://drive.google.com/file/d/1k0bitM5iUU-4UJTjsc9pVj1xav-0AAPJ/view?usp=sharing)
 
 **Figura 5.32.** Reproductor del video recortado en la landing de FleetProof publicada en Netlify.
+
+### Auditoría del video de producto — 29/11/2026
+
+El archivo se descargó sin iniciar sesión desde el enlace público. FFmpeg decodificó completo el video y audio sin errores. La duración medida es 142.663 s (2 min 22.66 s, redondeada a 2 min 23 s). Se revisaron fotogramas del recorrido y transcripción con marcas de tiempo.
+
+| Minutaje aproximado | Funcionalidad observada |
+|---|---|
+| 00:00–00:17 | Presentación e inicio de sesión. |
+| 00:17–00:28 | Dashboard, indicadores y reportes recientes. |
+| 00:28–00:50 | Consulta por placa ABC-123, fuentes y hallazgos del reporte. |
+| 00:50–01:13 | Activación y revisión de monitoreo. |
+| 01:13–01:57 | Gestión de flotas y creación de una agrupación. |
+| 01:57–02:19 | Planes semanal, mensual y anual; activación de suscripción. |
+| 02:19–02:23 | Cierre de sesión y final del recorrido. |
+
+El video corresponde a AV2 y no muestra IoT Mobile, JWT ni persistencia MySQL del Sprint 4. La narración menciona alertas por correo sin demostrarlas; el informe no acredita ese canal como operativo. Para evidenciar el alcance nuevo se requiere un complemento audiovisual celular → API → alerta/incidencia → dashboard, diferenciando sensores y entradas manuales.
+
+
+![Reproducción del video en la landing publicada](assets/chapter-5/sprint-4/product-player-published.jpg)
+
+El reproductor público avanzó de 0.20 a 12.72 segundos y se pausó después de comprobarlo; la duración expuesta por el navegador coincide con 142.663 s. La comprobación de archivo completo se registra en media-verification.json.
+
+
+![Fotogramas del recorrido del producto](assets/chapter-5/sprint-4/product-contact-sheet.jpg)
+
+**Auditoría audiovisual.** Fotogramas extraídos cada 15 segundos del archivo público. El [registro de verificación](assets/chapter-5/sprint-4/media-verification.json) conserva duración, hash y resultado de decodificación, sin redistribuir el video original.

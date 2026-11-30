@@ -1,0 +1,8 @@
+digraph G { rankdir=LR; graph [fontname="Arial", bgcolor="white", pad="0.3", nodesep="0.45", ranksep="0.6"]; node [shape=box, style="rounded,filled", fillcolor="#eef7f8", color="#087f8c", fontname="Arial", fontsize=12, margin="0.18"]; edge [fontname="Arial", fontsize=10, color="#52677b"];
+landing [label="Landing Page\nHTML / CSS / JavaScript\nNetlify: publicación documentada"];
+admin [label="Frontend administrativo\nAngular\nNetlify: publicación documentada"];
+mobile [label="IoT Mobile independiente\nAngular / navegador móvil\nRepositorio; dominio por verificar"];
+api [label="Backend REST\nJava 21 / Spring Boot\n/api/v1 · JWT",fillcolor="#16324f",fontcolor=white];
+db [shape=cylinder,label="MySQL · blip\n11 tablas · JPA\nPersistencia local verificada"];
+landing -> admin [label="Enlace de acceso"];admin -> api [label="HTTP(S) / JSON / Bearer"];mobile -> api [label="Autenticación, dispositivo y lecturas"];api -> db [label="JDBC / repositorios JPA"];
+}

@@ -1,0 +1,26 @@
+{
+  "version": "4.0.0",
+  "nrc": 7800,
+  "cover_pages": 1,
+  "report_pages": 210,
+  "empty_pages": [],
+  "broken_images": [],
+  "external_images_checked": 66,
+  "external_images_valid": 66,
+  "historical_organization_references": 2,
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "FleetProof — Informe del Trabajo Final — NRC 7800 — v4.0.0",
+    "author": "Equipo BLIP",
+    "subject": "1ASI0729 | Desarrollo de Aplicaciones Open Source | 202620 | TF",
+    "keywords": "FleetProof, BLIP, NRC 7800, Sprint 4, MySQL, IoT, v4.0.0",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "media_public_download": "PASS",
+  "media_complete_decode": "PASS"
+}

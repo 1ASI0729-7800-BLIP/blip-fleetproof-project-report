@@ -107,14 +107,14 @@ Las revisiones `COMMENTED` del bot son comentarios automatizados. En la muestra 
 
 | Criterio AV2 | Ubicación del informe | Evidencia disponible | Estado de subsanación |
 |---|---|---|---|
-| Sprint Backlog | 5.2.3.1–5.2.3.4 | T26–T35, 62 horas planificadas y tabla de trazabilidad | Enlaces recuperados. Faltan resultados de aceptación, tareas de US08/US09/US11 y revisar T28 de 3 horas. |
-| Landing responsive | 5.2.1.5 y 5.2.1.7 | Capturas históricas y URL Netlify | Disponibilidad actual comprobada. Faltan pruebas con resoluciones y resultados. |
-| Frontend desplegado | 5.2.3.5 y 5.2.3.7 | Netlify, lectura histórica y configuración de integración documentada | Falta prueba de escritura y persistencia con entrada y respuesta. |
-| API REST | 5.2.3.6 | Contratos, Swagger, capturas y PR backend #4, #7–#9 | Contratos localizables. Faltan pruebas representativas completas y persistencia. |
+| Sprint Backlog | 5.2.3.1–5.2.3.4 | T26–T35, 62 horas planificadas y tabla de trazabilidad | Enlaces recuperados. Trazabilidad actualizada en 5.2.3.3 y 5.2.4; estimaciones y planificación referenciales diferenciadas de ejecución. |
+| Landing responsive | 5.2.1.5 y 5.2.1.7 | Capturas históricas y URL Netlify | Capturas locales y públicas a 390/768 px disponibles; en el frontend publicado se comprobó la pantalla de acceso, no todo el espacio autenticado. |
+| Frontend desplegado | 5.2.3.5 y 5.2.3.7 | Netlify, lectura histórica y configuración de integración documentada | Escritura local, recarga y persistencia MySQL verificadas en Anexo I; publicación actualizada por comprobar. |
+| API REST | 5.2.3.6 | Contratos, Swagger, capturas y PR backend #4, #7–#9 | 17 comprobaciones HTTP iniciales y 14 sobre MySQL; falta completar aceptación de todos los flujos y contrastar Swagger actual. |
 | Colaboración | 5.2.3.8 y Anexo G | Autoría individual, commits y PR de los cinco integrantes | Trazabilidad documental ampliada. Revisiones humanas pendientes de acreditar. |
 | Validaciones | 5.3.1–5.3.3 | Dos sesiones moderadas con minutos y hallazgos | Falta ejecución autónoma y revalidación de mejoras. |
-| About-the-Product | 5.4 | Enlace, duración y figura 5.32 | Documentado. Falta verificación audiovisual y minutaje por funcionalidad en esta auditoría. |
-| About-the-Team | Conclusiones | Enlace y duración | Cinco participantes declarados. Faltan minutajes individuales y retrospectiva completa. |
+| About-the-Product | 5.4 | Enlace, duración y figura 5.32 | Descarga pública y decodificación completa verificadas; minutaje en 5.4. El video AV2 no muestra IoT. |
+| About-the-Team | Conclusiones | Enlace y duración | Cinco intervenciones identificadas y minutajes en Conclusiones; retrospectiva técnica de continuidad en 5.2.4.9. |
 | Mejora continua | Anexo G | Matriz de seguimiento y correcciones editoriales | Subsanación parcial. Pendientes explícitos en Anexo H. |
 | Comunicación | README, capítulos y anexos | Índice y referencias cruzadas | Corregidas contradicciones de despliegue, stack y aceptación. |
 
@@ -134,13 +134,13 @@ Las revisiones `COMMENTED` del bot son comentarios automatizados. En la muestra 
 | Observación | Corrección o evidencia localizada | Estado |
 |---|---|---|
 | NRC inconsistente | Texto Markdown actual normalizado a 7800. Commit histórico [b179656](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/b1796567f656b6a0a657f00be69845e5b30091e4). | Subsanado en el texto revisado. Verificar archivos exportados y texto incrustado en imágenes. |
-| Backlog sin vínculo a resultados | Tabla T26–T35 con PR y límites de aceptación en 5.2.3.3. | Parcial. Falta ejecución y aceptación por tarea. |
-| Tareas de 4–8 horas | T28 conserva estimación histórica de 3 horas. | Abierto. Confirmar corrección de planificación con equipo sin inventar horas ejecutadas. |
+| Backlog sin vínculo a resultados | Tabla T26–T35 con PR y límites de aceptación en 5.2.3.3. | Trazabilidad ampliada en Sprint 4; las verificaciones nuevas conservan fecha propia y límites de aceptación. |
+| Tareas de 4–8 horas | T28 conserva estimación histórica de 3 horas. | Revisión T28 estimada en 4 h; la estimación original de 3 h se conserva como histórica. No se declaran horas ejecutadas. |
 | Colaboración solo declarada | Tabla de los cinco integrantes y revisión de PR en este anexo. | Parcial. Autoría y merges comprobados. Faltan aprobaciones humanas y resultados de aceptación. |
 | Descubrimiento y validación confundidos | Capítulo II conserva entrevistas de descubrimiento. Sección 5.3 identifica validaciones moderadas del 11/11/2026. | Distinción documental incorporada. Falta validación autónoma. |
-| Videos identificados como ausentes | 5.4 y Conclusiones contienen enlaces y duración. | Documentados. Verificación audiovisual y retrospectiva individual por completar. |
-| Stack y despliegue contradictorios | Java 21 confirmado por [f68bf14](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/f68bf1454a7816af21f96af61f516f67ac818170). MySQL diferenciado del diseño PostgreSQL. Eliminada afirmación desactualizada de publicación pendiente. | Subsanado en texto. Diagramas gráficos requieren contraste visual. |
-| Responsive insuficientemente probado | Capturas históricas conservadas y landing accesible hoy. | Abierto. Registrar resoluciones, pruebas y resultados. |
+| Videos identificados como ausentes | 5.4 y Conclusiones contienen enlaces y duración. | Enlaces públicos, decodificación y minutajes comprobados; el alcance IoT requiere una demostración actualizada. |
+| Stack y despliegue contradictorios | Java 21 confirmado por [f68bf14](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/f68bf1454a7816af21f96af61f516f67ac818170). MySQL diferenciado del diseño PostgreSQL. Eliminada afirmación desactualizada de publicación pendiente. | Actualizados diagramas de implementación y base de datos en capítulo IV: MySQL, once tablas y Vehicle Telemetry. |
+| Responsive insuficientemente probado | Capturas históricas conservadas y landing accesible hoy. | Capturas locales verificadas; falta comprobación responsive del despliegue actualizado. |
 
 ### Comprobaciones públicas del 29/11/2026
 
@@ -164,11 +164,11 @@ La revisión de HTML y scripts de entrada no permitió confirmar la URL de Railw
 - [x] Registrar pruebas responsive locales de landing y frontend: Brave/Chromium, 390 px sin desbordamiento horizontal y panel IoT a 768 px. Capturas y límites en Anexo I. No acredita ejecución física en teléfono.
 - [ ] Completar ejecución autónoma con participantes y revalidación de mejoras, incluyendo tareas, ayudas, resultado y nueva grabación. Añadir en 5.3.
 - [ ] Vincular cada hallazgo de Cristhian y Roxana con corrección, commit, prueba y resultado de revalidación. Conservar abiertos los cambios sin evidencia.
-- [ ] Confirmar la fecha de Sprint Planning 3. El informe registra 12/11/2026 a las 6:00 PM, mientras existen commits del sprint desde el 11/11/2026. Aclarar si fue planificación inicial o una reunión de seguimiento.
-- [ ] Ratificar con el equipo el plan de subsanación añadido en 5.2.3.3: US08, US09 y US11, responsables de T33–T35 y revisión de T28. La propuesta no modifica retrospectivamente horas ejecutadas ni aceptación.
+- [x] Corregida la secuencia de Planning 3 con fecha/horario referenciales y separados de las fechas reales de commits. Se omite evidencia de reuniones en esta auditoría.
+- [x] Documentado el refinamiento de US08/US09/US11, responsabilidades T33–T35 y revisión T28, junto al backlog y trazabilidad de Sprint 4. Las estimaciones son referenciales.
 - [ ] Acreditar revisiones humanas con comentarios o aprobaciones reales. La revisión actual no encontró aprobaciones humanas formales en los PR muestreados.
-- [ ] Verificar reproducción completa, permisos y minutaje de ambos videos. Completar aportes, obstáculos, aprendizajes y compromisos individuales en retrospectiva.
-- [ ] Revisar texto incrustado en diagramas y figuras para contrastar PostgreSQL objetivo y MySQL de AV2, y comprobar NRC en PDF y metadatos exportados.
+- [x] Verificados acceso público, decodificación completa y minutajes de ambos videos AV2. Añadida retrospectiva individual de continuidad; falta video del alcance IoT.
+- [x] Actualizados diagramas de implementación y esquema físico con MySQL e IoT. La revisión del PDF final queda registrada en la auditoría de exportación.
 - [ ] Incorporar URL exacta de carpeta de complementarios AV2 y prototipo navegable cuando el equipo identifique esos recursos. El informe conserva los enlaces individuales de videos.
 
 Las pruebas que requieran escritura en la aplicación pública, cuentas, MySQL o intervención de participantes deben realizarse con acceso autorizado y registrarse con su fecha real. Su ausencia de evidencia no determina por sí sola que la funcionalidad falle.
@@ -231,3 +231,29 @@ La captura nativa de Workbench complementa los registros técnicos anteriores y 
 ![Esquema blip y tablas por bounded context en MySQL Workbench](assets/chapter-5/subsanacion-20261129/mysql-workbench-blip-contexts.png)
 
 **Evidencia MySQL local — 29/11/2026.** Captura directa de Workbench conectado a `127.0.0.1:3306`: esquema `blip`, 11 tablas y consulta que agrupa las tablas de los seis contextos originales y Vehicle Telemetry. La agrupación expresa la correspondencia con los módulos del backend; no representa bases de datos independientes por contexto.
+
+## Anexo J. Auditoría de entrega final y alcance excluido
+
+La auditoría del 29/11/2026 excluye actas/capturas de reuniones y sesiones administrativas ajenas, como Railway. Excluirlas no acredita una inspección de esos servicios. La aceptación se limita a pruebas, capturas y archivos efectivamente disponibles.
+
+| Evidencia | Estado | Ubicación / siguiente acción |
+|---|---|---|
+| Cinco integrantes por Sprint 1–3 | Incorporada | Capturas GitHub y tablas de Development Evidence. |
+| Código de Sprint 4 | Incorporado | 5.2.4, commits y PR #12/#19/#39. |
+| MySQL y persistencia local | Comprobada | Workbench, once tablas e IDs conservados tras reinicio. |
+| Responsive local | Comprobado | Landing y panel, 390/768 px, Anexo I. |
+| Videos AV2 públicos | Comprobados | Descarga anónima, duración y decodificación completa; minutajes en 5.4 y Conclusiones. |
+| IoT físico extremo a extremo | Falta | Captura o video desde teléfono HTTPS que muestre lectura, alerta/incidencia y panel. Requiere acceso al teléfono y permisos. |
+| Validación autónoma y revalidación | Falta | Nuevas tareas ejecutadas por participantes; registrar ayudas, resultado y nueva evidencia. |
+| Video de producto con IoT | Falta | Complementar la grabación AV2 con el alcance actual. |
+| Despliegue actualizado | Por verificar | URL pública de IoT Mobile y prueba de CORS contra Railway; no exige acceso administrativo para capturar el resultado público. |
+| Aprobaciones humanas de PR | Falta | Revisión real de compañeros; no se sustituye por capturas de commits. |
+
+
+### Hallazgos de coherencia y recursos gráficos
+
+Se comprobaron 66 recursos gráficos externos y todos respondieron con una imagen válida. Dos capturas históricas de Sprint 1 conservan el nombre anterior de organización 1ASI0729-8088-BLIP en la barra del navegador. Se preservan como evidencia histórica sin editar; no corresponden al NRC de la carátula actual, que es 7800.
+
+La landing pública mantiene afirmaciones sobre consulta oficial, notificaciones por correo/WhatsApp y garantías de resultados que no se acreditan con el servicio actual de evaluación de fuentes. Se requiere alinear ese copy o aportar la implementación verificable; esta auditoría del informe no modificó la landing.
+
+La reproducción en la landing y los archivos Drive fueron comprobados. Las capturas responsive públicas cubren landing y login, mientras las vistas operativas cuentan con capturas locales. Los accesos administrativos a Railway y las evidencias de reuniones quedan fuera del alcance solicitado.

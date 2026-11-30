@@ -1,0 +1,15 @@
+digraph G { rankdir=LR; graph [fontname="Arial", bgcolor="white", pad="0.3", nodesep="0.45", ranksep="0.6"]; node [shape=box, style="rounded,filled", fillcolor="#eef7f8", color="#087f8c", fontname="Arial", fontsize=12, margin="0.18"]; edge [fontname="Arial", fontsize=10, color="#52677b"];
+node [shape=record];
+users [label="{users|id BIGINT PK|email UNIQUE|account_type}"];
+subscriptions [label="{subscriptions|id BIGINT PK|user_id|plan / status / vehicle_limit}"];
+vehicles [label="{vehicles|id BIGINT PK|user_id / fleet_id|plate UNIQUE}"];
+fleets [label="{fleets|id BIGINT PK|user_id / name}"];
+reports [label="{vehicle_reports|id BIGINT PK|user_id / vehicle_id|version / sources_json}"];
+monitoring [label="{monitoring|id BIGINT PK|user_id / vehicle_id UNIQUE|status / last_cycle}"];
+alerts [label="{alerts|id BIGINT PK|user_id / vehicle_id / report_id|type / status / raised_at}"];
+cases [label="{resolution_cases|id BIGINT PK|user_id / vehicle_id / report_id|finding_id / due_date / status}"];
+activities [label="{case_activities|id BIGINT PK|case_id / actor_id|action_type / recorded_at}"];
+devices [label="{telemetry_devices|id BIGINT PK|user_id / vehicle_id|device_id UNIQUE / thresholds}"];
+readings [label="{telemetry_readings|id BIGINT PK|user_id / vehicle_id / device_id|alert_id / resolution_case_id|recorded_at / measurements}"];
+edge [style=dashed,arrowhead=none];users -> {subscriptions vehicles fleets reports monitoring alerts cases devices readings};fleets -> vehicles;vehicles -> {reports monitoring alerts cases devices readings};cases -> activities;devices -> readings;readings -> alerts;readings -> cases;
+}

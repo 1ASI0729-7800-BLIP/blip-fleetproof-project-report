@@ -8,6 +8,7 @@
 | 0.4.0 | 2026-11-12 | Equipo BLIP | Integración de las correcciones de los capítulos I–V, actualización del stack a Angular y Spring Boot, incorporación de trazabilidad de requisitos, seis bounded contexts del frontend y validaciones moderadas de Sprint 3. |
 | 0.4.1 | 2026-11-12 | Quintanilla Pozo, Gonzalo Samuel | Revisión transversal del README, Student Outcome, Sprint 3, conclusiones, anexos, workplan y control de calidad; alineación del estado documentado con los repositorios actuales. |
 | 0.4.2 | 2026-11-29 | Reyes Limo, Sebastian | Subsanación AV2: evidencias individuales de Sprint 1–3, capturas responsive, evidencia de MySQL Workbench y comprobación de persistencia local. |
+| 4.0.0 | 2026-11-29 | Equipo BLIP | Entrega final: Sprint 4, MySQL e IoT, auditoría audiovisual, carátula, trazabilidad, Student Outcome y retrospectiva. |
 
 ## Subsanación documental local — 29/11/2026
 

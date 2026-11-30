@@ -446,41 +446,35 @@ Step 10: Bounded Contexts
 
 ### 4.6.2 Software Architecture Context Diagram
 
-<img width="598" height="479" alt="image" src="https://github.com/user-attachments/assets/d473c49e-8794-4d81-92dd-67952af5de81" />
+![Contexto implementado de FleetProof](assets/chapter-4/current-implementation/context.png)
 
-**Explicación, decisiones y relación con otros artefactos:** El diagrama de contexto representa los límites del sistema central y sus interacciones con los tres perfiles de usuario identificados, así como los servicios externos para procesamiento de pagos, consulta de fuentes oficiales mediante APIs autorizadas y proveedores habilitados (con políticas formales de manejo de indisponibilidad) y despacho de notificaciones.
+El sistema atiende a propietarios/compradores y gestores de flota. Un celular autorizado aporta ubicación y movimiento mediante APIs del navegador. Temperatura, voltaje y RPM se ingresan manualmente. Las fuentes vehiculares oficiales no están conectadas: el servicio actual informa su indisponibilidad cuando no existe un proveedor configurado.
 
 ### 4.6.3 Software Architecture Container Diagrams
 
-El diagrama de componentes desglosa la aplicación backend RESTful API (monolito modular en Spring Boot / Java) en sus módulos y componentes internos organizados por Bounded Contexts, detallando el flujo desde los controladores HTTP hasta los adaptadores externos y la persistencia relacional con Spring Data JPA.
+![Contenedores de FleetProof](assets/chapter-4/current-implementation/containers.png)
 
-<img width="534" height="426" alt="image" src="https://github.com/user-attachments/assets/92acedae-5c34-4b7e-a955-0d3d37d1d25e" />
-<img width="559" height="344" alt="image" src="https://github.com/user-attachments/assets/9f021252-c681-4932-a614-a436a307cd9e" />
-
-
-**Explicación, decisiones y relación con otros artefactos:**
-El diagrama de nivel C3 desglosa los componentes internos de la API propuesta en Spring Boot / Java bajo el principio de diseño dirigido por el dominio (DDD):
-* **VehicleQueryService y SourceConnectorAdapter:** Implementan la política de resiliencia frente a la caída de portales externos, ejecutando reintentos exponenciales y coordinando la resolución de retos CAPTCHA antes de persistir los datos de la placa.
-* **MonitoringBackgroundWorker y ChangeDetectionService:** Ejecutan tareas en segundo plano (planificación de tareas propuesta para Spring Boot) para consultar fuentes periódicamente, comparar los estados de los vehículos y despachar alertas a través de *NotificationAdapter*.
-* **Capa de Persistencia (JPA):** Centraliza el acceso a la base de datos relacional mediante el patrón repositorio y Unit of Work, asegurando consistencia transaccional en el guardado de reportes, historiales de monitoreo y membresías de usuarios.
+La landing y el frontend administrativo tienen publicación histórica en Netlify. IoT Mobile es otra aplicación Angular, almacenada en Iot-Blip, que requiere un dominio HTTPS para comprobar sensores físicos. Ambas aplicaciones consumen la API Spring Boot mediante JSON y Bearer JWT. El backend persiste mediante JDBC/JPA en MySQL. La comprobación local utiliza el esquema blip y no acredita el estado interno de Railway.
 
 ### 4.6.4 Software Architecture Components Diagrams
-<img width="709" height="670" alt="image" src="https://github.com/user-attachments/assets/7a51f6fb-e0e5-41aa-af0d-233545c0c934" />
 
+![Componentes por bounded context](assets/chapter-4/current-implementation/components.png)
 
-**Explicación, decisiones y relación con otros artefactos:** El diagrama de despliegue representa la distribución objetivo en infraestructura cloud: Landing Page y Frontend SPA en CDN, API RESTful y procesos programados en un contenedor Linux PaaS, base de datos relacional PostgreSQL gestionada y conexiones seguras vía HTTPS/TLS hacia proveedores autorizados de pagos, almacenamiento, notificaciones y consultas registrales. Estos componentes externos no se consideran implementados mientras no exista integración y evidencia verificable; la entrega AV2 documenta un backend Spring Boot desplegado con MySQL. Las fuentes vehiculares y el pago QR conservan datos o comportamiento simulados. PostgreSQL corresponde al diseño objetivo de esta figura.
+Los controladores verifican identidad y pertenencia de recursos y delegan en servicios de aplicación y repositorios. Los seis contextos originales se complementan con Vehicle Telemetry. Cuando una lectura excede los umbrales, el servicio de telemetría registra la anomalía, genera una alerta y una incidencia con su actividad. El modelo evita presentar como implementados conectores oficiales, cobros reales o notificaciones por correo sin evidencia de ejecución.
+
+Los archivos fuente DOT de los diagramas se conservan junto a sus imágenes para permitir su revisión y regeneración. Representan la implementación observada el 29/11/2026, no una infraestructura externa inspeccionada.
 
 ## 4.7 Software Object-Oriented Design
 
 ### 4.7.1 Class Diagrams
 
-El diagrama de clases de diseño modela las entidades de dominio, raíces de agregado y métodos de comando organizados estrictamente en los seis Bounded Contexts definidos para el sistema.
+El diagrama de clases siguiente conserva el diseño conceptual de los seis contextos originales. Vehicle Telemetry se incorpora en los diagramas de implementación de 4.6 y en el esquema físico de 4.8. Los servicios externos y permisos propuestos en este diseño no se consideran implementados por aparecer en la figura.
 
 <img width="788" height="777" alt="image" src="https://github.com/user-attachments/assets/94a9044a-5750-4a39-ad2f-72fcddc83485" />
 
 
 **Explicación, decisiones y relación con otros artefactos:**
-El diagrama modela exactamente los 6 Bounded Contexts y sus respectivos comandos del sistema:
+El diagrama conceptual propone los seis contextos originales y sus comandos:
 * **User Management:** La raíz de agregado `User` centraliza la autenticación y la gestión de identidad.
 * **Subscription Management:** La entidad `Subscription` gestiona la activación de servicios (monitoreo o flota) tras validar pagos con Taypi.
 * **Vehicle Information:** La entidad `Vehicle` aplica las políticas de validación previa de placa y contiene la lógica de reintento ante fuentes oficiales no disponibles.
@@ -490,7 +484,7 @@ El diagrama modela exactamente los 6 Bounded Contexts y sus respectivos comandos
 
 
 **Eventos de Dominio y Flujo de Integración entre Contextos:**  
-Para garantizar el desacoplamiento y la consistencia eventual entre los módulos, la interacción entre Bounded Contexts se articula mediante eventos de dominio asíncronos:
+El diseño original propone los siguientes eventos de dominio. Su enumeración no acredita mensajería asíncrona desplegada; la implementación actual utiliza servicios de aplicación y eventos internos de Spring:
 1. `VehiculoRegistradoEvent`: Emitido por *Vehicle Information* cuando una placa válida es ingresada; consumido por *Fleet Management* para asociar la unidad a la flota.
 2. `ObservacionDetectadaEvent`: Emitido por *Vehicle Monitoring* tras identificar un cambio crítico o documento próximo a vencer (SOAT/Revisión Técnica); consumido por *Fleet Management* para generar el registro de atención.
 3. `ResponsableAsignadoEvent`: Emitido por *Fleet Management* cuando el gestor delega la resolución de una alerta a un operador.
@@ -502,18 +496,12 @@ Para garantizar el desacoplamiento y la consistencia eventual entre los módulos
 
 ### 4.8.1 Database Diagrams
 
-El diagrama de base de datos representa el modelo relacional propuesto para PostgreSQL mediante Spring Data JPA. El despliegue documentado en AV2 utiliza MySQL. El esquema conceptual organiza las tablas normalizadas en función de los seis Bounded Contexts del sistema.
-<img width="757" height="479" alt="image" src="https://github.com/user-attachments/assets/7da5e8de-b91b-4711-b46c-d4571b0e54f2" />
+El esquema implementado utiliza MySQL y once tablas. Los identificadores son BIGINT/Long; no se declara una migración a UUID ni tablas intermedias que no existen.
 
-Explicación, decisiones y relación con otros artefactos:
+![Esquema físico MySQL implementado](assets/chapter-4/current-implementation/database.png)
 
-El diseño físico de la base de datos implementa las siguientes decisiones técnicas:
+Las líneas discontinuas representan referencias lógicas de identificadores utilizadas por la aplicación; no certifican restricciones FOREIGN KEY físicas. El esquema contiene users, subscriptions, vehicles, fleets, vehicle_reports, monitoring, alerts, resolution_cases, case_activities, telemetry_devices y telemetry_readings. La pertenencia a una cuenta se valida en el backend.
 
-Normalización y consistencia relacional: El esquema se encuentra normalizado en Tercera Forma Normal (3FN), desacoplando los datos estáticos de la unidad en VEHICLES, la trazabilidad de consultas externas en SOURCE_CHECKS y la consolidación histórica en VEHICLE_REPORTS.
+La información de fuentes se conserva en sources_json de vehicle_reports. Los vehículos incluyen fleet_id y responsible; el modelo actual no utiliza FLEET_VEHICLE_ASSIGNMENTS. Las lecturas incluyen los identificadores de alerta e incidencia resultantes cuando existe una anomalía. La unicidad de placa, correo y dispositivo y los índices de consulta proceden de los mappings JPA.
 
-Identificadores UUID: El diseño objetivo propone claves primarias UUID para garantizar unicidad global. La implementación inicial del backend utiliza identificadores numéricos `Long`; antes de integrar los bounded contexts se debe decidir y documentar una única estrategia de identidad y migración.
-
-Persistencia con Spring Data JPA: La implementación utiliza entidades JPA y repositorios relacionales. H2 se conserva para desarrollo local y MySQL fue aprovisionado en Railway para producción mediante variables de entorno. El modelo aún debe reforzar algunas relaciones y restricciones para alcanzar completamente el diseño objetivo.
-
-Separación de responsabilidades de monitoreo y flota: La tabla FLEET_VEHICLE_ASSIGNMENTS actúa como tabla intermedia que relaciona flotas con vehículos y delega formalmente la supervisión a un usuario responsable (responsible_user_id), mientras que VEHICLE_MONITORINGS y MONITORING_ALERTS administran de forma independiente las alertas generadas por cambios en las fuentes.
-
+MySQL se utiliza para ejecución local; H2 permanece en el perfil de pruebas automatizadas. Las capturas de Workbench y los resultados de persistencia están en el capítulo V y Anexo I. Las relaciones y restricciones adicionales constituyen mejoras del modelo y no se presentan como implementadas.
