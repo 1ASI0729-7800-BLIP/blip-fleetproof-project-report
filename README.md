@@ -1,6 +1,6 @@
 <div class="report-cover" align="center">
 <img src="docs/assets/cover/upc-logo.png" alt="Universidad Peruana de Ciencias Aplicadas" width="90">
-<p>Universidad Peruana de Ciencias Aplicadas<br>Facultad de Ingeniería<br>Carrera de Ingeniería de Software<br>Ciclo 2026-2</p>
+<p>Universidad Peruana de Ciencias Aplicadas<br>Carrera de Ingeniería de Software</p>
 <p><strong>1ASI0729<br>Desarrollo de Aplicaciones Open Source</strong><br>NRC<br><strong>7800</strong></p>
 <p><strong>Informe del Trabajo Final</strong><br>Docente<br><strong>Robles Fernández, Iván</strong><br>Equipo<br><strong>BLIP</strong><br>Proyecto<br><strong>FleetProof</strong><br><strong>Integrantes</strong></p>
 <table class="cover-members" align="center">
