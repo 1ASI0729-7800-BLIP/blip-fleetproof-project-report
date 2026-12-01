@@ -24,7 +24,7 @@
 | U202311656 | Reyes Limo, Sebastian | `llegastian11` | Team Leader, SCM, investigación, Fleet Management, `shared` y documentación |
 | U202315007 | Quintanilla Pozo, Gonzalo Samuel | `GoldQP` | Lean UX, Identity and Access Management y apoyo en integración |
 | U202311464 | Gómez De La Torre, Rodrigo | `rod670` | Requirements Specification y Report Management |
-| U202316049 | Morales, Jefferson | `Fenfito` | UX Research y Vehicle Monitoring |
+| U202316049 | Morales Yapuchura, Jefferson Bayron | `Fenfito` | UX Research y Vehicle Monitoring |
 | U202314216 | Gorbeña Vargas, Eduardo Alexander | `EduardooGV` | Product Design, Landing Page y Vehicle Information |
 
 Las responsabilidades anteriores resumen los aportes documentados durante AV1, TB1 y Sprint 3. La autoría definitiva de cada entrega se acredita mediante commits, ramas, Pull Requests, merges y evidencias enlazadas en el Capítulo V.
