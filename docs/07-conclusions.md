@@ -10,7 +10,7 @@ Las entrevistas y validaciones aportan evidencia cualitativa sobre el problema y
 
 El frontend utiliza Angular, TypeScript y Angular Material, y está organizado en seis bounded contexts: Identity and Access Management, Subscription Management, Vehicle Information, Fleet Management, Report Management y Vehicle Monitoring, además de `shared`. Durante Sprint 3 se retiró el consumo de JSON Server y se configuró la URL pública del backend; el informe registra su publicación en Netlify y una consulta de lectura al backend. La aceptación por historia sigue requiriendo pruebas específicas de entradas, respuestas y persistencia.
 
-El backend se consolidó como un monolito modular en Java 21 y Spring Boot, organizado mediante Domain-Driven Design y persistencia con Spring Data JPA. La versión desplegada en Railway utiliza MySQL, publica Swagger y 15 rutas OpenAPI para los seis contextos. Las comprobaciones públicas obtuvieron HTTP 200 y CORS autorizó el dominio de Netlify. Este avance no equivale todavía a integración con fuentes vehiculares oficiales ni a autenticación y pagos de producción.
+El backend se consolidó como un monolito modular en Java 21 y Spring Boot, organizado mediante Domain-Driven Design y persistencia con Spring Data JPA. En Sprint 3, la versión desplegada en Railway utilizó MySQL y publicó Swagger con 15 rutas OpenAPI para los seis contextos originales. Sprint 4 amplió el contrato con autenticación JWT, telemetría y actividades de incidencias. Las comprobaciones públicas iniciales obtuvieron HTTP 200 y CORS autorizó el dominio del frontend; posteriormente se habilitó el acceso de IoT Mobile. Las fuentes vehiculares oficiales y los pagos reales permanecen fuera de la integración acreditada.
 
 ## Validación y evidencia
 
@@ -42,7 +42,13 @@ Los cinco integrantes presentan sus aportes al proyecto. El video dura **7 min 3
 
 La entrega final incorpora una aplicación IoT Mobile independiente, autenticación JWT, pertenencia de recursos por cuenta, telemetría y atención de incidencias. El esquema MySQL blip contiene once tablas; las incidencias creadas mediante API permanecieron después de reiniciar Spring Boot. Las correcciones técnicas y sus límites se detallan en 5.2.4 y Anexo I.
 
-El trabajo permite demostrar persistencia local y reglas ante anomalías. La ejecución física de sensores, las pruebas autónomas con participantes y la comprobación del despliegue actualizado permanecen como evidencias por completar. Las capturas de reuniones y accesos administrativos de Railway no forman parte de esta auditoría.
+### Conclusión del incremento integrado — TB2
+
+La integración de IoT Mobile con el backend y el panel web permitió pasar de las pruebas locales a una comprobación con un dispositivo físico en movimiento. El equipo confirmó que un integrante utilizó el celular durante un trayecto en bus mientras otro observaba la actualización de la telemetría desde su PC. Esta comprobación respalda el funcionamiento del envío y la visualización remota entre ambos clientes y muestra la utilidad de centralizar el seguimiento de un vehículo para una persona que no se encuentra a bordo.
+
+El principal aprendizaje fue que el funcionamiento distribuido depende tanto del código como de la configuración del despliegue: corregir el directorio de publicación en Netlify y autorizar el dominio de IoT Mobile en CORS permitió utilizar la misma cuenta desde la aplicación del celular. JWT, el aislamiento de recursos y la persistencia MySQL complementan ese flujo y mantienen la relación entre usuario, vehículo y lecturas.
+
+La prueba de movimiento fue comunicada por el equipo; aún debe adjuntarse su captura o grabación para que el evaluador pueda reproducir la revisión documental. Este resultado no acredita por sí solo exactitud de GPS, latencia medida, generación de alertas durante el trayecto ni persistencia tras reiniciar el servicio público. La persistencia después del reinicio y las reglas ante anomalías cuentan con pruebas locales diferenciadas en el Anexo I. Se recomienda conservar evidencia fechada de cada parte del flujo y completar los escenarios de aceptación aún abiertos.
 
 ### Minutaje de About the Team
 
