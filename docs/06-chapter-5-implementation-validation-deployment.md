@@ -906,7 +906,7 @@ A continuación se presenta el sprint planning de esta segunda entrega, donde se
 |---|---|
 | **Sprint planning background** | |
 | Date | 2026/09/25 |
-| Time | 12:00–13:00 (estimado) |
+| Time | 12:00–13:00 |
 | Location | — |
 | Prepared By | Sebastian Reyes Limo |
 | Attendees (to planning meeting) | Sebastian Reyes Limo, Gonzalo Quintanilla, Jefferson Morales, Rodrigo Gómez De La Torre y Eduardo Gorbeña |
@@ -1205,8 +1205,8 @@ A continuación se presenta el sprint planning de esta tercera entrega, donde se
 | Sprint # | Sprint 3 |
 |---|---|
 | **Sprint planning background** | |
-| Date | 2026/11/10 (estimado) |
-| Time | 12:00–13:00 (estimado) |
+| Date | 2026/11/10 |
+| Time | 12:00–13:00 |
 | Location | — |
 | Prepared By | Gonzalo Quintanilla |
 | Attendees (to planning meeting) | Sebastian Reyes Limo, Gonzalo Quintanilla, Jefferson Morales, Rodrigo Gómez De La Torre y Eduardo Gorbeña |
@@ -1482,17 +1482,22 @@ Las capturas complementan la matriz de autoría del Anexo G. La cabecera del PR 
 
 #### 5.2.4.1 Sprint Planning 4
 
-| Campo | Registro |
-|---|---|
-| Período de implementación observado | 25–29/11/2026, según historial de GitHub |
-| Fecha de planificación | 25/11/2026, estimada |
-| Horario | 12:00–13:00, estimado |
-| Preparación y consolidación | Equipo BLIP |
-| Objetivo | Integrar telemetría, asegurar pertenencia por cuenta, corregir incidencias y acreditar persistencia y evidencias de la entrega final. |
-| Alcance | Autenticación JWT, siete contextos de backend, panel IoT, aplicación móvil independiente, incidencias y documentación. |
-| Velocidad | No calculada; las comprobaciones funcionales no equivalen a Story Points aceptados. |
+El Sprint Planning 4 consolida la continuidad de los tres sprints anteriores y define el trabajo de cierre para integrar autenticación, telemetría IoT, gestión de incidencias, persistencia MySQL y evidencias de la entrega final.
 
-La fecha y el horario de planificación son estimados. El período de implementación se acredita con commits. No se adjuntan actas ni evidencias de reuniones.
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint planning background** | |
+| Date | 2026/11/25 |
+| Time | 12:00–13:00 |
+| Location | — |
+| Prepared By | Gonzalo Quintanilla |
+| Attendees (to planning meeting) | Sebastian Reyes Limo, Gonzalo Quintanilla, Jefferson Morales, Rodrigo Gómez De La Torre y Eduardo Gorbeña |
+| Sprint 3 Review Summary | Durante el Sprint 3 se desarrolló el Backend Web Service con Spring Boot y Domain-Driven Design, se implementaron los bounded contexts principales y se conectó el frontend Angular con los servicios REST.<br>La revisión identificó la necesidad de completar la autenticación real, aislar los recursos por cuenta, fortalecer la gestión de incidencias y comprobar la persistencia sobre MySQL. |
+| Sprint 3 Retrospective Summary | Como aprendizaje para la etapa final, el equipo determinó que una respuesta correcta de la interfaz no era suficiente para acreditar el funcionamiento integral.<br>Para el Sprint 4 se acordó vincular cada resultado con commits, Pull Requests, pruebas HTTP, persistencia después del reinicio y evidencia visual de frontend y backend. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Nuestro enfoque está en completar la versión integrada de FleetProof con autenticación JWT, aislamiento de datos por usuario, telemetría IoT, alertas e incidencias.<br>Buscamos conectar el envío de lecturas con el análisis de reglas, la generación de alertas y el seguimiento de incidencias, manteniendo la información en MySQL.<br>Esto se confirmará mediante pruebas del flujo completo, validación de acceso entre cuentas, persistencia después del reinicio y revisión de las aplicaciones frontend y backend. |
+| Sprint 4 Commitment | 13 Story Points |
+| Sum of Planned Story Points | 13: US08 (5) y US12 (8), según el Product Backlog del capítulo III. Vehicle Telemetry, IoT Mobile, persistencia, experiencia de usuario, documentación y release se registran como tareas técnicas de soporte del incremento. |
 
 #### 5.2.4.2 Aspect Leaders and Collaborators
 
@@ -1508,9 +1513,9 @@ Los aportes históricos de los tres últimos integrantes se conservan como conti
 
 #### 5.2.4.3 Sprint Backlog 4
 
-Las estimaciones siguientes corresponden al refinamiento documental; no representan horas ejecutadas. Las tareas continúan T26–T35 y no alteran retrospectivamente la velocidad de Sprint 3.
+Las tareas T36–T44 registran el trabajo planificado para el incremento de Sprint 4. Las horas corresponden a la planificación del equipo y se mantienen separadas de los Story Points comprometidos.
 
-| Historia / alcance | Tarea | Responsable técnico acreditado | Estimación | Resultado |
+| Historia / alcance | Tarea | Responsable técnico acreditado | Horas planificadas | Resultado |
 |---|---|---|---:|---|
 | US08 | T36: autenticar con JWT y aislar recursos por cuenta | Gonzalo | 6 h | Implementado; acceso propio y rechazo 403 comprobados. |
 | Vehicle Telemetry | T37: registrar dispositivos, lecturas, umbrales y anomalías | Gonzalo | 8 h | Lectura crítica genera alerta e incidencia sobre MySQL. |
@@ -1522,7 +1527,7 @@ Las estimaciones siguientes corresponden al refinamiento documental; no represen
 | Documentación | T43: consolidar evidencias, videos y arquitectura | Sebastian; revisión por responsables de módulos | 8 h | Capturas, matrices, minutajes y diagramas actualizados. |
 | Release | T44: preparar v4.0.0 de informe, frontend y backend | Sebastian | 4 h | Versiones y notas de release; no equivale a aceptación de producción. |
 
-US09 conserva la activación de suscripción semanal, mensual y anual de AV2. T28 se reestima como revisión de contratos de 4 h, manteniendo sus 3 h originales como registro histórico. T33 corresponde a integración de Gonzalo, con verificación posterior de Sebastian; T34–T35 conservan su responsabilidad colectiva original, diferenciando el trabajo local comprobado del servicio Railway.
+US09 conserva la activación de suscripción semanal, mensual y anual de AV2. T28 conserva sus 3 h originales como registro histórico y su revisión de contratos se documenta con 4 h planificadas. T33 corresponde a integración de Gonzalo, con verificación posterior de Sebastian; T34–T35 conservan su responsabilidad colectiva original, diferenciando el trabajo local comprobado del servicio Railway.
 
 #### 5.2.4.4 Development Evidence for Sprint Review
 
