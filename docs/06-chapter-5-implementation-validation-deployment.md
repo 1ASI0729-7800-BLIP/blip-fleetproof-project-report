@@ -1631,43 +1631,42 @@ La evidencia individual distingue autoría, responsabilidad de módulo y ejecuci
 
 ###### Pulse
 
-> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Pulse del repositorio `blip-fleetproof-frontend` correspondiente al Sprint 4. Nombre sugerido: `assets/chapter-5/sprint-4/insights/frontend-pulse.png`.
+![Pulse del Frontend Web Application durante Sprint 4](assets/chapter-5/sprint-4/insights/frontend-pulse.png)
 
-**Figura pendiente.** Pulse del Frontend Web Application durante Sprint 4. La captura debe mostrar el período consultado y la actividad integrada.
+**Figura:** Pulse del Frontend Web Application durante Sprint 4. La captura muestra el período consultado y la actividad integrada.
 
 ###### Contributors
 
-> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Contributors del repositorio `blip-fleetproof-frontend`. Nombre sugerido: `assets/chapter-5/sprint-4/insights/frontend-contributors.png`.
+![Contributors del Frontend Web Application durante Sprint 4](assets/chapter-5/sprint-4/insights/frontend-contributors.png)
 
-**Figura pendiente.** Contributors del Frontend Web Application durante Sprint 4. La captura permitirá contrastar autores, commits y período de actividad.
+**Figura:** Contributors del Frontend Web Application durante Sprint 4. La captura permite contrastar autores, commits y período de actividad.
 
 ###### Network graph
 
-> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Network del repositorio `blip-fleetproof-frontend`. Nombre sugerido: `assets/chapter-5/sprint-4/insights/frontend-network.png`.
+![Network graph del Frontend Web Application](assets/chapter-5/sprint-4/insights/frontend-network.png)
 
-**Figura pendiente.** Network graph del Frontend Web Application, con la rama `feature/sprint4` y su integración a `develop`.
+**Figura:** Network graph del Frontend Web Application, con la rama `feature/sprint4` y su integración a `develop`.
 
 ##### Backend Web Service
 
 ###### Pulse
 
-> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Pulse del repositorio `blip-fleetproof-backend` correspondiente al Sprint 4. Nombre sugerido: `assets/chapter-5/sprint-4/insights/backend-pulse.png`.
+![Pulse del Backend Web Service durante Sprint 4](assets/chapter-5/sprint-4/insights/backend-pulse.png)
 
-**Figura pendiente.** Pulse del Backend Web Service durante Sprint 4. La captura debe mostrar el período consultado y la actividad integrada.
+**Figura:** Pulse del Backend Web Service durante Sprint 4. La captura muestra el período consultado y la actividad integrada.
 
 ###### Contributors
 
-> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Contributors del repositorio `blip-fleetproof-backend`. Nombre sugerido: `assets/chapter-5/sprint-4/insights/backend-contributors.png`.
+![Contributors del Backend Web Service durante Sprint 4](assets/chapter-5/sprint-4/insights/backend-contributors.png)
 
-**Figura pendiente.** Contributors del Backend Web Service durante Sprint 4. La captura permitirá contrastar autores, commits y período de actividad.
+**Figura:** Contributors del Backend Web Service durante Sprint 4. La captura permite contrastar autores, commits y período de actividad.
 
 ###### Network graph
 
-> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Network del repositorio `blip-fleetproof-backend`. Nombre sugerido: `assets/chapter-5/sprint-4/insights/backend-network.png`.
+![Network graph del Backend Web Service](assets/chapter-5/sprint-4/insights/backend-network.png)
 
-**Figura pendiente.** Network graph del Backend Web Service, con la rama `feature/sprint4` y su integración a `develop`.
+**Figura:** Network graph del Backend Web Service, con la rama `feature/sprint4` y su integración a `develop`.
 
-Cuando se incorporen las seis capturas, cada una debe conservar el repositorio, la fecha de consulta y el rango temporal visibles. Estas evidencias complementarán la trazabilidad por commit y Pull Request registrada en 5.2.4.4; no se interpretarán como una medición directa del esfuerzo individual.
 
 #### 5.2.4.9 Sprint Retrospective
 
