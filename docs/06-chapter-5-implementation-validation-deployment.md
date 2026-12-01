@@ -1496,36 +1496,43 @@ El Sprint Planning 4 consolida la continuidad de los tres sprints anteriores y d
 | Sprint 3 Retrospective Summary | Como aprendizaje para la etapa final, el equipo determinó que una respuesta correcta de la interfaz no era suficiente para acreditar el funcionamiento integral.<br>Para el Sprint 4 se acordó vincular cada resultado con commits, Pull Requests, pruebas HTTP, persistencia después del reinicio y evidencia visual de frontend y backend. |
 | **Sprint Goal & User Stories** | |
 | Sprint 4 Goal | Nuestro enfoque está en completar la versión integrada de FleetProof con autenticación JWT, aislamiento de datos por usuario, telemetría IoT, alertas e incidencias.<br>Buscamos conectar el envío de lecturas con el análisis de reglas, la generación de alertas y el seguimiento de incidencias, manteniendo la información en MySQL.<br>Esto se confirmará mediante pruebas del flujo completo, validación de acceso entre cuentas, persistencia después del reinicio y revisión de las aplicaciones frontend y backend. |
-| Sprint 4 Commitment | 13 Story Points |
+| Sprint 4 Velocity | No calculada con aceptación verificable. El compromiso documentado es de 13 Story Points. |
 | Sum of Planned Story Points | 13: US08 (5) y US12 (8), según el Product Backlog del capítulo III. Vehicle Telemetry, IoT Mobile, persistencia, experiencia de usuario, documentación y release se registran como tareas técnicas de soporte del incremento. |
 
 #### 5.2.4.2 Aspect Leaders and Collaborators
 
-| Integrante | Responsabilidad por módulo | Evidencia o alcance |
-|---|---|---|
-| Sebastian Reyes Limo | Fleet Management, shared, integración documental y aplicación IoT Mobile | Correcciones frontend ef22b94, backend 55ef862, app móvil 49f6708 y reporte 053fbc1. |
-| Gonzalo Samuel Quintanilla Pozo | IAM, backend e integración IoT | JWT, identidad, aislamiento, telemetría y flujo de incidencias: commits 24b9404, cfc0762 y frontend b765099. |
-| Jefferson Bayron Morales Yapuchura | Vehicle Monitoring y apoyo backend | Continuidad del contexto implementado en AV2; aporte y aprendizaje expuestos en About the Team, 06:50–07:32. |
-| Rodrigo Gómez De La Torre | Report Management y arquitectura/documentación | Continuidad del módulo y de los diagramas; aportes documentados en AV2 y About the Team, 03:57–05:17. |
-| Eduardo Alexander Gorbeña Vargas | Vehicle Information y diseño de producto | Continuidad de registro/listado e identidad visual; aporte documentado en AV2 y About the Team, 05:17–06:50. |
+La matriz LACX sigue el formato de los sprints anteriores y organiza las responsabilidades de integración y continuidad de módulos. La autoría efectiva se acredita por separado en Development Evidence.
 
-Los aportes históricos de los tres últimos integrantes se conservan como continuidad de módulos; no se atribuyen a ellos los commits nuevos firmados por Sebastian o Gonzalo.
+| Team Member Last Name, First Name | GitHub Username | Backend & JWT L/C | Vehicle Telemetry L/C | IoT Mobile L/C | Frontend & MySQL QA L/C | Report & Evidence L/C |
+|---|---|:---:|:---:|:---:|:---:|:---:|
+| **Reyes Limo Sebastian** | llegastian11 | C | C | L | L | L |
+| **Quintanilla Pozo Gonzalo Samuel** | GoldQP | L | L | C | C | C |
+| **Morales Yapuchura Jefferson Bayron** | Fenfito | C | C | — | — | C |
+| **Gómez De La Torre Rodrigo** | rod670 | — | — | — | C | C |
+| **Gorbeña Vargas Eduardo Alexander** | EduardooGV | — | — | — | C | C |
+
+**Nota.** L = *Leader*; C = *Collaborator*; — = sin responsabilidad específica registrada para ese aspecto. La continuidad de Jefferson en Vehicle Monitoring, Rodrigo en Report Management y Eduardo en Vehicle Information no atribuye a ellos commits nuevos de Sebastian o Gonzalo. La matriz organiza responsabilidades; no sustituye evidencia de ejecución individual.
 
 #### 5.2.4.3 Sprint Backlog 4
 
 Las tareas T36–T44 registran el trabajo planificado para el incremento de Sprint 4. Las horas corresponden a la planificación del equipo y se mantienen separadas de los Story Points comprometidos.
 
-| Historia / alcance | Tarea | Responsable técnico acreditado | Horas planificadas | Resultado |
-|---|---|---|---:|---|
-| US08 | T36: autenticar con JWT y aislar recursos por cuenta | Gonzalo | 6 h | Implementado; acceso propio y rechazo 403 comprobados. |
-| Vehicle Telemetry | T37: registrar dispositivos, lecturas, umbrales y anomalías | Gonzalo | 8 h | Lectura crítica genera alerta e incidencia sobre MySQL. |
-| US12 | T38: registrar actividades y gestión de incidencias | Gonzalo | 6 h | Servicios y vistas implementados; cierre completo requiere prueba adicional. |
-| IoT Mobile | T39: crear aplicación Angular independiente | Sebastian | 8 h | Build, lint y diez tests correctos; sensores físicos pendientes. |
-| US12 | T40: corregir creación manual y fecha obligatoria | Sebastian | 4 h | Formulario guarda y mantiene el registro al recargar. |
-| Persistencia | T41: configurar blip y verificar reinicio | Sebastian | 4 h | Once tablas y persistencia MySQL comprobadas. |
-| Experiencia de usuario | T42: limpiar copy IoT y corregir responsive | Sebastian | 4 h | Sin subtítulos de prueba; capturas a 390 y 768 px. |
-| Documentación | T43: consolidar evidencias, videos y arquitectura | Sebastian; revisión por responsables de módulos | 8 h | Capturas, matrices, minutajes y diagramas actualizados. |
-| Release | T44: preparar v4.0.0 de informe, frontend y backend | Sebastian | 4 h | Versiones y notas de release; no equivale a aceptación de producción. |
+<table>
+<tr><td>Sprint #</td><td colspan="7">Sprint 4</td></tr>
+<tr><td colspan="2">User Story</td><td colspan="2">Work-Item / Task</td><td>Description</td><td>Estimation (Hours)</td><td>Assigned To</td><td>Status (Pendiente / En progreso / En revisión / Completado)</td></tr>
+<tr><td>Id</td><td>Title</td><td>Id</td><td>Title</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>US08</td><td>Acceso y perfil</td><td>T36</td><td>Autenticar con JWT y aislar recursos</td><td>Implementar identidad y permisos por cuenta; acceso propio y rechazo 403 comprobados.</td><td>6</td><td>Gonzalo Quintanilla</td><td>Completado</td></tr>
+<tr><td>-</td><td>Vehicle Telemetry</td><td>T37</td><td>Registrar dispositivos y lecturas</td><td>Implementar umbrales y anomalías; lectura crítica genera alerta e incidencia sobre MySQL en pruebas locales.</td><td>8</td><td>Gonzalo Quintanilla</td><td>Completado</td></tr>
+<tr><td>US12</td><td>Resolver con evidencia</td><td>T38</td><td>Registrar actividades de incidencias</td><td>Servicios y vistas implementados; aceptación del cierre completo aún por verificar.</td><td>6</td><td>Gonzalo Quintanilla</td><td>En revisión</td></tr>
+<tr><td>-</td><td>IoT Mobile</td><td>T39</td><td>Crear aplicación Angular independiente</td><td>Build, lint y diez tests correctos; prueba celular–PC comunicada por el equipo, pendiente de adjuntar captura o grabación.</td><td>8</td><td>Sebastian Reyes Limo</td><td>Completado</td></tr>
+<tr><td>US12</td><td>Resolver con evidencia</td><td>T40</td><td>Corregir creación manual de incidencias</td><td>Validar fecha obligatoria y conservar el registro después de recargar.</td><td>4</td><td>Sebastian Reyes Limo</td><td>Completado</td></tr>
+<tr><td>-</td><td>Persistencia</td><td>T41</td><td>Configurar blip y verificar reinicio</td><td>Comprobar once tablas y conservación de incidencias tras reiniciar MySQL/Spring Boot local.</td><td>4</td><td>Sebastian Reyes Limo</td><td>Completado</td></tr>
+<tr><td>-</td><td>Experiencia de usuario</td><td>T42</td><td>Corregir copy IoT y responsive</td><td>Eliminar subtítulos técnicos y comprobar vistas de 390 y 768 px.</td><td>4</td><td>Sebastian Reyes Limo</td><td>Completado</td></tr>
+<tr><td>-</td><td>Documentación</td><td>T43</td><td>Consolidar evidencias y arquitectura</td><td>Actualizar matrices, videos, diagramas y capturas; completar evidencia audiovisual de la prueba física.</td><td>8</td><td>Sebastian Reyes Limo; revisión por responsables de módulos</td><td>En revisión</td></tr>
+<tr><td>-</td><td>Release</td><td>T44</td><td>Preparar v4.0.0</td><td>Publicar versiones y notas de informe, frontend y backend; release no equivale a aceptación de producción.</td><td>4</td><td>Sebastian Reyes Limo</td><td>Completado</td></tr>
+</table>
+
+Las tareas T36–T44 suman **52 horas planificadas**. «Completado» describe la implementación de la tarea; los resultados y límites de aceptación se detallan en 5.2.4.4–5.2.4.5. La captura y URL pública del tablero de Sprint 4 deben incorporarse cuando se disponga del recurso; no se sustituye por un tablero recreado.
 
 US09 conserva la activación de suscripción semanal, mensual y anual de AV2. T28 conserva sus 3 h originales como registro histórico y su revisión de contratos se documenta con 4 h planificadas. T33 corresponde a integración de Gonzalo, con verificación posterior de Sebastian; T34–T35 conservan su responsabilidad colectiva original, diferenciando el trabajo local comprobado del servicio Railway.
 
@@ -1546,55 +1553,82 @@ El siguiente registro complementa la matriz de aceptación con los commits incor
 
 **Frontend Web Application**
 
-| Commit | Autor | Aporte verificable |
-|---|---|---|
-| [7f1a086](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7f1a086) | Gonzalo | API y diálogo para registrar actividades del flujo de incidencias. |
-| [b3d4f1b](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/b3d4f1b) | Gonzalo | Estados de telemetría e incidencias y actualización de localización. |
-| [1d2a947](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/1d2a947) | Gonzalo | Detalle de telemetría, alertas y cierre de incidencias. |
-| [a48273e](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/a48273e) | Gonzalo | Ruta independiente para el emisor de datos IoT. |
-| [8afcc89](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/8afcc89) | Gonzalo | Documentación del flujo de telemetría y de la ruta IoT. |
-| [09b2e58](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/09b2e58) | Gonzalo | Icono para ocultar contraseña. |
-| [c3092f3](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/c3092f3) | Gonzalo | Rediseño de autenticación y control para mostrar u ocultar contraseña. |
-| [6760618](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/6760618) | Gonzalo | Ajustes responsive de las vistas de autenticación. |
-| [7d35b21](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7d35b21) | Gonzalo | Mensajes localizados para el registro y la gestión de vehículos. |
-| [80603a8](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/80603a8) | Gonzalo | Mejora de alertas, incidencias, detalle de telemetría y localización. |
-| [b765099](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/b765099) | Gonzalo | Interceptor de autenticación y manejo del token en registro e inicio de sesión. |
-| [ef22b94](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/ef22b94) | Sebastian | Simplificación de etiquetas IoT y validación de fechas de incidencias. |
-| [04706cd](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/04706cd) | Sebastian | Preparación de la versión `v4.0.0` del frontend. |
+<table>
+<thead><tr><th>Repository</th><th>Branch</th><th>Commit Id</th><th>Commit Message</th><th>Commit Message Body</th><th>Committed on (Date)</th></tr></thead>
+<tbody>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7f1a086ff3a1204787811da55e09084f7b417496">7f1a086</a></td><td>feat: implement case workflow API and dialog for managing case activities</td><td>—</td><td>2026-11-27</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/b3d4f1b36efc42f19c58ae9106e9149d249fdb97">b3d4f1b</a></td><td>feat: enhance telemetry and case management with new statuses and localization updates</td><td>—</td><td>2026-11-27</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/1d2a9470e5edc6de598725efe8bb1dea6ed94805">1d2a947</a></td><td>feat: add telemetry details to alerts and enhance case management with closed status</td><td>—</td><td>2026-11-27</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/a48273e8edb3f1e4c4599b5f38cd74283c302501">a48273e</a></td><td>feat: add route for IoT simulator view in telemetry module</td><td>—</td><td>2026-11-27</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/8afcc899604b91b52363f95c51ad6138a07d0450">8afcc89</a></td><td>feat: update README with IoT telemetry integration details and simulator route</td><td>—</td><td>2026-11-27</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/09b2e58f450abb23822fb48c1eb046bdf9ba15ab">09b2e58</a></td><td>feat: add LucideEyeOff icon to app configuration</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/c3092f3c673e19bf2dcada48ea3e224b84c0e3d8">c3092f3</a></td><td>feat: enhance authentication view with improved layout and password visibility toggle</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/676061888ca643fa6ee9349aa90e2a885b2c07d6">6760618</a></td><td>feat: enhance authentication styles with responsive design and improved layout</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7d35b21dfbdceb1d88c4f7d73eaeae8b94ddf40b">7d35b21</a></td><td>feat: update localization files with new vehicle management and registration messages</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/80603a8381f0b451016a66c65b683b768efbad49">80603a8</a></td><td>feat: enhance alerts and case workflow views with improved telemetry details and localization updates</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/b765099a096e68ba4269b20de9ba59a95d022771">b765099</a></td><td>feat: implement authentication interceptor and update sign-in/register methods to handle access tokens</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/ef22b94d75ff350ed2a2cb8b8d932454bb971c6d">ef22b94</a></td><td>fix(frontend): simplify telemetry labels and validate incident dates</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/04706cdb785e1e08b5e4b3f80348d602c066076d">04706cd</a></td><td>chore(release): prepare frontend version 4.0.0</td><td>—</td><td>2026-11-29</td></tr>
+</tbody>
+</table>
 
 Los cambios se revisaron e integraron mediante los PR [#15](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/15), [#16](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/16), [#17](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/17), [#18](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/18) y [#19](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/19). El merge final de Sprint 4 en `develop` corresponde a [7b564cf](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7b564cf).
 
 **Backend Web Service**
 
-| Commit | Autor | Aporte verificable |
-|---|---|---|
-| [6bd1dbe](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/6bd1dbe) | Gonzalo | Generación de alertas e incidencias desde telemetría. |
-| [eddb3e7](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/eddb3e7) | Gonzalo | Entidad y repositorio de actividades de incidencias. |
-| [cfc0762](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/cfc0762) | Gonzalo | Servicio de aplicación y controlador REST de telemetría. |
-| [71f7078](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/71f7078) | Gonzalo | Colección Postman para el flujo IoT de extremo a extremo. |
-| [c7be027](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/c7be027) | Gonzalo | Aislamiento de alertas por usuario autenticado. |
-| [6187014](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/6187014) | Gonzalo | Contrato de creación de usuario con contraseña de entrada. |
-| [4b22826](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/4b22826) | Gonzalo | Identidad de la petición aplicada a flotas. |
-| [76ef74e](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/76ef74e) | Gonzalo | Aislamiento de monitoreos por usuario. |
-| [ed6ebf2](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/ed6ebf2) | Gonzalo | Aislamiento de reportes por usuario. |
-| [a981e63](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/a981e63) | Gonzalo | Pertenencia de incidencias al usuario autenticado. |
-| [863ea9a](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/863ea9a) | Gonzalo | Contrato de inicio de sesión con contraseña. |
-| [9ec52a7](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/9ec52a7) | Gonzalo | Aislamiento de suscripciones por usuario. |
-| [e5d2725](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/e5d2725) | Gonzalo | Pertenencia y filtrado en telemetría. |
-| [0381548](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/0381548) | Gonzalo | JWT y cifrado de contraseña en el controlador de usuarios. |
-| [7e934b5](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/7e934b5) | Gonzalo | Validación del identificador de flota en vehículos. |
-| [202cddc](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/202cddc) | Gonzalo | Pertenencia de vehículos al usuario autenticado. |
-| [9df0097](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/9df0097) | Gonzalo | Ajustes de persistencia para reportes vehiculares. |
-| [d032885](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/d032885) | Gonzalo | Filtro de autenticación JWT. |
-| [fc2cdaa](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/fc2cdaa) | Gonzalo | Servicio de creación y validación de tokens JWT. |
-| [7c9a9eb](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/7c9a9eb) | Gonzalo | Esquema Bearer JWT en OpenAPI/Swagger. |
-| [98ff148](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/98ff148) | Gonzalo | Servicio para cifrar y verificar contraseñas. |
-| [ed891a7](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/ed891a7) | Gonzalo | Pruebas automatizadas del servicio de contraseñas. |
-| [24b9404](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/24b9404) | Gonzalo | Configuración JWT e identidad de la petición. |
-| [55ef862](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/55ef862) | Sebastian | Corrección de incidencias manuales y configuración local MySQL. |
-| [d9065dc](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/d9065dc) | Sebastian | Preparación de la versión `v4.0.0` del backend. |
+<table>
+<thead><tr><th>Repository</th><th>Branch</th><th>Commit Id</th><th>Commit Message</th><th>Commit Message Body</th><th>Committed on (Date)</th></tr></thead>
+<tbody>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/6bd1dbead6e259e4ac7c63e23febc9376c095a68">6bd1dbe</a></td><td>feat: enhance alert and resolution case functionality with telemetry support</td><td>—</td><td>2026-11-27</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/eddb3e795985282d80493a8679c38aaa9655327c">eddb3e7</a></td><td>feat: add CaseActivityEntity and CaseActivityRepository for case activity tracking</td><td>—</td><td>2026-11-27</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/cfc076200a33eeec901a903b486d2997fc49c126">cfc0762</a></td><td>feat: implement telemetry application service and controller for IoT readings</td><td>—</td><td>2026-11-27</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/71f70784773704228e5d2edbf06f8014f4a16d1c">71f7078</a></td><td>feat: add Postman collection for FleetProof IoT end-to-end demo</td><td>—</td><td>2026-11-27</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/c7be02796fc8da793a8463ac4144a1a24eeec545">c7be027</a></td><td>feat: enhance AlertsController with user authentication and vehicle ownership validation</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/61870148c667616739529c824cb601d4e8a1a71b">6187014</a></td><td>feat: update CreateUserResource to use plain password instead of passwordHash</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/4b228263f3fbec2848b7df34ecf2d2f9e2da30ad">4b22826</a></td><td>feat: update FleetController to use RequestIdentity for user validation</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/76ef74e7c29077567a1d0858942b95db15362fb8">76ef74e</a></td><td>feat: enhance MonitoringController with user authentication and vehicle ownership validation</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/ed6ebf22cda185127c77c999a27f381bd09709ca">ed6ebf2</a></td><td>feat: enhance ReportController with user authentication and vehicle ownership validation</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/a981e633bb5e3d77fdeacc2e394a9e858c7c044e">a981e63</a></td><td>feat: enhance ResolutionCaseController with user authentication and vehicle ownership validation</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/863ea9ab0db0065fa212a99467d694c6686bb31a">863ea9a</a></td><td>feat: update SignInResource to use plain password instead of passwordHash</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/9ec52a7c73c7f938df995568b428ab476b0bb526">9ec52a7</a></td><td>feat: enhance SubscriptionsController with user authentication and ownership validation</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/e5d27252fe976d9654688c9549eed2788dc1d253">e5d2725</a></td><td>feat: enhance TelemetryController with vehicle ownership validation and user filtering</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/03815482762b7c8ac7684741641f03a3a1d14556">0381548</a></td><td>feat: enhance UsersController with JWT authentication and password encoding</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/7e934b525012565b46ab77303b069b06985bbf41">7e934b5</a></td><td>feat: update Vehicle class to enforce non-negative fleetId validation</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/202cddc9972b6cb376959544a299d8b7b7cf2620">202cddc</a></td><td>feat: enhance VehicleController with ownership validation and user request handling</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/9df00978e8378d1447824022ac72f8a2d8b8400d">9df0097</a></td><td>feat: update VehicleReportEntity to enhance occurredAt field and sourcesJson column definition</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/d032885ea11e458a0dcc5174d5abb625a13682e0">d032885</a></td><td>feat: add JwtAuthenticationFilter for Bearer token validation and user authentication</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/fc2cdaaea437282bc9137f2a8f2ae841e876ffb3">fc2cdaa</a></td><td>feat: implement JwtService for token issuance and verification</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/7c9a9eba800663760af0a701765d2f4d5097c47b">7c9a9eb</a></td><td>feat: add OpenApiConfiguration for JWT bearer authentication support</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/98ff148ad9bf4f3dac1bc78750c2783f9fbe7a6e">98ff148</a></td><td>feat: implement PasswordService for secure password encoding and verification</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/ed891a79c931f0d6e7ef4cadaf28e7efe21c753c">ed891a7</a></td><td>test: add unit tests for PasswordService encoding and verification</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/24b9404c7b93b037042a39c13b36434d00b145a3">24b9404</a></td><td>feat: add JWT configuration properties and implement request identity utility</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/55ef862e8a051f3158eff8ec8260e0d3fad091ba">55ef862</a></td><td>fix(cases): persist manual incidents and configure local MySQL</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/d9065dc8b8dfeb1406cbebdae5d037b8e79c1935">d9065dc</a></td><td>chore(release): prepare backend version 4.0.0</td><td>—</td><td>2026-11-29</td></tr>
+</tbody>
+</table>
 
 Los cambios se integraron mediante los PR [#10](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/10), [#11](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/11) y [#12](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/12). El merge final de Sprint 4 en `develop` corresponde a [e11ce91](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/e11ce91).
+
+**IoT Mobile y documentación**
+
+<table>
+<thead><tr><th>Repository</th><th>Branch</th><th>Commit Id</th><th>Commit Message</th><th>Commit Message Body</th><th>Committed on (Date)</th></tr></thead>
+<tbody>
+<tr><td>1ASI0729-7800-BLIP/Iot-Blip</td><td>feature/sprint4-iot-mobile</td><td><a href="https://github.com/1ASI0729-7800-BLIP/Iot-Blip/commit/49f67085ae989e175b79acd0dd6aff44c92f9e2c">49f6708</a></td><td>feat(iot): add standalone mobile telemetry application</td><td>—</td><td>2026-11-29</td></tr>
+</tbody>
+</table>
+
+<table>
+<thead><tr><th>Repository</th><th>Branch</th><th>Commit Id</th><th>Commit Message</th><th>Commit Message Body</th><th>Committed on (Date)</th></tr></thead>
+<tbody>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-project-report</td><td>feature/sprint3-capitulo-5 / feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/053fbc1b082c5adc31e6c359b85aa39222bce3fa">053fbc1</a></td><td>docs(ch5): add sprint evidence and verify MySQL persistence</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-project-report</td><td>feature/sprint3-capitulo-5 / feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/f43799492bbeed153495196b76dc0c4888841560">f437994</a></td><td>docs(report): update Sprint 4 commit traceability and integrate validation evidence</td><td>—</td><td>2026-11-30</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-project-report</td><td>feature/sprint3-capitulo-5 / feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/46aaab0f837eb5246185993efc2f4649b5ec0ab2">46aaab0</a></td><td>docs(ch5): update Sprint 4 insights with GitHub data for frontend and backend</td><td>—</td><td>2026-11-30</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-project-report</td><td>feature/sprint3-capitulo-5 / feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/25cb01d43ba20307f6625ee8c44945a8f7f6e3e8">25cb01d</a></td><td>docs(ch5): update Sprint 4 planning details and goals, refine task estimations</td><td>—</td><td>2026-11-30</td></tr>
+</tbody>
+</table>
+
+Las ramas indicadas corresponden al historial de trabajo documentado; los mensajes, cuerpos y fechas se extraen de los commits originales. La matriz inicial conserva autor, tarea, PR y resultado de prueba.
 
 #### 5.2.4.5 Execution Evidence for Sprint Review
 
@@ -1605,7 +1639,7 @@ La batería de QA comprende 17 comprobaciones HTTP en el entorno inicial H2 y 14
 | Formulario de incidencia y recarga | Captura incidencia-guardada del Anexo I | Guardado visible; captura inicial en H2. |
 | Persistencia MySQL | mysql-persistence-20261129.json y Workbench | Reinicio del backend mantiene IDs; prueba local. |
 | Responsive | iot-mobile, iot-tablet y landing-mobile | 390/768 px sin overflow en las vistas comprobadas; no sustituye teléfono físico. |
-| Permisos y sensores físicos | Aplicación IoT Mobile preparada | Falta ejecución autorizada en teléfono por HTTPS. |
+| Celular físico en movimiento | Prueba comunicada por el equipo; captura o grabación aún no adjunta | Un integrante transmitió desde un bus y otro observó actualizaciones en PC. No acredita latencia medida ni persistencia pública después de reiniciar. |
 
 ![Landing publicada a 390 px](assets/chapter-5/sprint-4/landing-published-390.jpg)
 
@@ -1618,9 +1652,35 @@ Las comprobaciones a 390 y 768 px no detectaron desbordamiento horizontal. Las c
 
 Además de los contratos históricos de AV2, el backend incorpora autenticación con password y JWT, telemetry-devices, telemetry-readings y actividades de incidencias. El contrato técnico conserva engineDataSource=SIMULATED para temperatura, voltaje y RPM ingresados manualmente; la interfaz no muestra etiquetas técnicas. La aplicación móvil utiliza la misma API y no accede directamente a MySQL ni al dashboard.
 
+
+La tabla sigue el formato de documentación de servicios utilizado en los sprints anteriores. Se contrastó con [OpenAPI público de Railway](https://blip-fleetproof-backend-production.up.railway.app/v3/api-docs) el 30/11/2026; [Swagger UI](https://blip-fleetproof-backend-production.up.railway.app/swagger-ui/index.html) permite consultar los esquemas completos. Los ejemplos siguientes ilustran la estructura de las respuestas documentadas; no representan nuevas solicitudes ejecutadas ni datos de usuarios.
+
+| Endpoint / verbo HTTP | Parámetros y cuerpo | Response documentado y ejemplo |
+|---|---|---|
+| `POST /api/v1/users/sign-in` | —; JSON SignInResource: email, password | 200; AuthenticationResource. Ejemplo estructural: `{"user": 1, "accessToken": "valor ilustrativo", "tokenType": "valor ilustrativo", "expiresIn": 1}` |
+| `GET /api/v1/telemetry-readings` | vehicleId (query), limit (query) | 200; lista de TelemetryReadingResource. Ejemplo estructural: `[{"id": 1, "userId": 1, "vehicleId": 1, "deviceId": "valor ilustrativo"}]` |
+| `POST /api/v1/telemetry-readings` | —; JSON CreateTelemetryReadingResource: deviceId, vehicleId, recordedAt, latitude, longitude, locationAccuracyMeters, gpsSpeedKph, headingDegrees, sessionDistanceKm, accelerationMagnitude, harshMovementDetected, engineTemperatureCelsius, vehicleBatteryVoltage, engineRpm, locationSource, motionSource, engineDataSource | 200; TelemetryReadingResource. Ejemplo estructural: `{"id": 1, "userId": 1, "vehicleId": 1, "deviceId": "valor ilustrativo"}` |
+| `GET /api/v1/telemetry-devices` | vehicleId (query) | 200; lista de TelemetryDeviceResource. Ejemplo estructural: `[{"id": 1, "deviceId": "valor ilustrativo", "userId": 1, "vehicleId": 1}]` |
+| `POST /api/v1/telemetry-devices` | —; JSON TelemetryDeviceRequest: deviceId, vehicleId, name, active, minimumTemperatureCelsius, maximumTemperatureCelsius, maximumSpeedKph, minimumBatteryVoltage | 200; TelemetryDeviceResource. Ejemplo estructural: `{"id": 1, "deviceId": "valor ilustrativo", "userId": 1, "vehicleId": 1}` |
+| `GET /api/v1/cases/{id}/activities` | id (path) | 200; lista de ActivityResource. Ejemplo estructural: `[{"id": 1, "caseId": 1, "actorId": 1, "action": "valor ilustrativo"}]` |
+| `POST /api/v1/cases/{id}/activities` | id (path); JSON ActivityRequest: actorId, action, description, responsible | 201; ActivityResource. Ejemplo estructural: `{"id": 1, "caseId": 1, "actorId": 1, "action": "valor ilustrativo"}` |
+| `GET /api/v1/vehicles/{vehicleId}/telemetry/latest` | vehicleId (path) | 200; TelemetryReadingResource. Ejemplo estructural: `{"id": 1, "userId": 1, "vehicleId": 1, "deviceId": "valor ilustrativo"}` |
+
+Los recursos de telemetría y actividades requieren identidad autenticada y pertenencia del recurso. Las respuestas de error documentadas incluyen 400, 404 y 409; las pruebas de autenticación y aislamiento se conservan en Anexo I. El esquema de cada recurso define los tipos y campos completos; el ejemplo parcial no sustituye ese contrato.
+
+**Repositorio:** [Backend FleetProof](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend). **Commits relacionados:** [cfc0762](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/cfc0762), telemetría REST; [7c9a9eb](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/7c9a9eb), esquema Bearer JWT; [71f7078](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/71f7078), colección Postman IoT. Las capturas históricas de Swagger permanecen en 5.2.3.6; falta incorporar una interacción visual específica de estos endpoints nuevos.
+
 #### 5.2.4.7 Software Deployment Evidence for Sprint Review
 
-Las releases v4.0.0 identifican snapshots de código y documentación. El frontend y backend conservan sus despliegues históricos; la publicación de la nueva versión y el dominio de IoT Mobile requieren comprobación pública. No se inspeccionaron sesiones administrativas de Railway ni se incluyen credenciales.
+Durante Sprint 4 se prepararon las releases v4.0.0 de frontend, backend e informe y se publicó la aplicación IoT Mobile en Netlify. La configuración del directorio de compilación y la autorización del dominio IoT en CORS permitieron el acceso con la cuenta de FleetProof. El equipo confirmó una prueba celular–PC en movimiento; su captura o grabación debe adjuntarse para documentar el resultado.
+
+* **Landing Page:** [Netlify](https://fleetproof-landingpage.netlify.app/).
+* **Frontend Web Application:** [Netlify](https://blip-fleetproof.netlify.app/).
+* **IoT Mobile:** [Netlify](https://iot-mobilee.netlify.app/), rama `feature/sprint4-iot-mobile`.
+* **Backend Web Service:** [Swagger Railway](https://blip-fleetproof-backend-production.up.railway.app/swagger-ui/index.html).
+* **Persistencia:** MySQL; configuración mediante variables de entorno, sin credenciales en el informe.
+
+La publicación se distingue de las pruebas de aceptación. No se inspeccionaron sesiones administrativas de Railway.
 
 ![Release del frontend v4.0.0](assets/chapter-5/sprint-4/github-frontend-release-v4.jpg)
 
@@ -1630,7 +1690,7 @@ Las capturas de GitHub muestran la publicación, tag y commit de frontend/backen
 
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
-La evidencia individual distingue autoría, responsabilidad de módulo y ejecución de integración. Los PR #12, #19 y #39 permiten revisar los cambios antes de integrarlos. Los cinco integrantes mantienen responsabilidad por sus módulos; no se confunde la cantidad de commits con esfuerzo o calificación. Las calificaciones del Performance son asignadas por el Team Leader.
+La evidencia individual distingue autoría, responsabilidad de módulo y ejecución de integración. Los PR #12 del backend, #19 del frontend y #39 del informe registran la integración de los cambios; el merge no equivale a una aprobación formal de revisión. Los cinco integrantes mantienen responsabilidad por sus módulos; no se confunde la cantidad de commits con esfuerzo o calificación. Las calificaciones del Performance son asignadas por el Team Leader.
 
 ##### Frontend Web Application
 
