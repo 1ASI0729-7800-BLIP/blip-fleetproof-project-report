@@ -1,0 +1,7 @@
+digraph G { rankdir=TB; graph [fontname="Arial", bgcolor="white", pad="0.3", nodesep="0.45", ranksep="0.6"]; node [shape=box, style="rounded,filled", fillcolor="#eef7f8", color="#087f8c", fontname="Arial", fontsize=12, margin="0.18"]; edge [fontname="Arial", fontsize=10, color="#52677b"];
+http [label="Controladores REST + RequestIdentity\nJWT y pertenencia de recursos",fillcolor="#16324f",fontcolor=white];
+user [label="User Management\nUsuarios y autenticación"];sub [label="Subscription Management\nPlanes y activación"];vehicle [label="Vehicle Information\nVehículos"];fleet [label="Fleet Management\nFlotas, incidencias y actividades"];report [label="Report Management\nReportes y evaluación de fuentes"];monitor [label="Vehicle Monitoring\nMonitoreo y alertas"];iot [label="Vehicle Telemetry\nDispositivos, lecturas y umbrales"];
+http -> {user sub vehicle fleet report monitor iot};iot -> monitor [label="Alerta por anomalía"];iot -> fleet [label="Incidencia y actividad"];iot -> vehicle [label="Validar vehículo y pertenencia"];
+jpa [shape=cylinder,label="Persistencia MySQL\nRepositorios Spring Data JPA"];
+{user sub vehicle fleet report monitor iot} -> jpa;
+}

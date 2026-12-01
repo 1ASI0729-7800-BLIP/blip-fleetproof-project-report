@@ -11,6 +11,9 @@ El curso contribuye al **ABET - EAC - Student Outcome 3: capacidad de comunicars
 | AV2 | Comunicación oral | **Sebastian** condujo las validaciones con Cristhian Amaya y Roxana Limo y grabó el video About the Product. **Sebastian**, **Samuel**, **Rodrigo**, **Eduardo** y **Jefferson** presentaron sus aportes en el [video About the Team](07-conclusions.md#video-about-the-team). | La demostración del producto explicó el uso del frontend y las sesiones recogieron observaciones de los perfiles particular y empresarial. |
 | AV2 | Comunicación escrita | **Sebastian** corrigió el frontend y documentó las validaciones con hallazgos y marcas de tiempo. **Samuel** trabajó en el backend y documentó el Sprint 3. **Jefferson** colaboró en el desarrollo del backend. **Eduardo** y **Rodrigo** subsanaron observaciones del informe. | El equipo integró la documentación del Sprint 3, las correcciones del informe y los resultados de validación para relacionar la implementación con las necesidades de los usuarios. |
 
+| TF | Comunicación escrita | **Sebastian** consolidó correcciones de incidencias, aplicación IoT Mobile, pruebas MySQL y evidencias de la entrega final. **Gonzalo Samuel** implementó autenticación JWT, pertenencia de recursos e integración de telemetría. **Jefferson** mantiene la responsabilidad de Vehicle Monitoring y apoyo backend; **Rodrigo**, Report Management y arquitectura/documentación; **Eduardo**, Vehicle Information e identidad visual. Sus aportes históricos y responsabilidades se conservan sin atribuirles los commits nuevos de otros autores. | El equipo relaciona código, pruebas y documentación, y diferencia implementación local, publicación y aceptación. Sprint 4 incluye trazabilidad por tarea y evidencia verificable. |
+| TF | Comunicación oral | El video disponible recoge la explicación de **Sebastian**, **Gonzalo Samuel**, **Rodrigo**, **Eduardo** y **Jefferson** sobre sus módulos en AV2. Se incorporó el minutaje individual y la retrospectiva técnica de continuidad. La exposición del alcance IoT debe complementarse con evidencia audiovisual actual; no se considera grabada una intervención nueva sin archivo. | La comunicación efectiva exige mantener el alcance y la fecha de cada demostración, explicar las limitaciones y permitir que el evaluador localice lo efectivamente demostrado. |
+
 ## Evidencias relacionadas
 
 - Capítulo I: problema, segmentos, Lean UX e hipótesis.
@@ -21,3 +24,7 @@ El curso contribuye al **ABET - EAC - Student Outcome 3: capacidad de comunicars
 - Anexos: repositorios, despliegues, videos y archivos finales disponibles.
 
 El historial de GitHub permite comprobar contribuciones escritas e integraciones. Sin embargo, la cantidad de commits no sustituye la calidad del aporte ni acredita por sí sola el dominio oral del trabajo realizado.
+
+## Trazabilidad individual de AV2
+
+Los commits de Sebastian, Gonzalo Samuel, Jefferson, Rodrigo y Eduardo se detallan con su autoría y Pull Requests en el [Anexo G](09-annexes.md#anexo-g-subsanación-documental-y-evidencia-github-de-av2). La apertura de un PR, la autoría de sus commits y el merge son acciones distintas. La consulta de revisiones no identificó aprobaciones humanas formales en los PR muestreados.

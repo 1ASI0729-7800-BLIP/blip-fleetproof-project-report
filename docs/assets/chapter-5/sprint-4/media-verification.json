@@ -1,0 +1,18 @@
+{
+  "product": {
+    "drive_id": "1k0bitM5iUU-4UJTjsc9pVj1xav-0AAPJ",
+    "anonymous_download": true,
+    "duration_seconds": 142.663401,
+    "sha256": "bd52e5a45a4127f7aeae60a276f13e510c6948b266953480491eb7b4d513d7ad",
+    "full_decode": "PASS",
+    "audit_date": "2026-11-29"
+  },
+  "team": {
+    "drive_id": "1_nJ6RfL8EJEy9pMxYwACRxUXkV4gmNjI",
+    "anonymous_download": true,
+    "duration_seconds": 452.233333,
+    "sha256": "cd5ee992cd4b1babb0ab1dc5adc10f9d2e17636568c86ffc3b4738771e9b351b",
+    "full_decode": "PASS",
+    "audit_date": "2026-11-29"
+  }
+}

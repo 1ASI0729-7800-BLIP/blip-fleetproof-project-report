@@ -1,0 +1,12 @@
+bounded_context	TABLE_NAME
+Fleet Management	case_activities
+Fleet Management	fleets
+Fleet Management	resolution_cases
+Report Management	vehicle_reports
+Subscription Management	subscriptions
+User Management	users
+Vehicle Information	vehicles
+Vehicle Monitoring	alerts
+Vehicle Monitoring	monitoring
+Vehicle Telemetry	telemetry_devices
+Vehicle Telemetry	telemetry_readings
