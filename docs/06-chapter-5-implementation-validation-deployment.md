@@ -1569,10 +1569,11 @@ El siguiente registro complementa la matriz de aceptación con los commits incor
 <tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/b765099a096e68ba4269b20de9ba59a95d022771">b765099</a></td><td>feat: implement authentication interceptor and update sign-in/register methods to handle access tokens</td><td>—</td><td>2026-11-29</td></tr>
 <tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/ef22b94d75ff350ed2a2cb8b8d932454bb971c6d">ef22b94</a></td><td>fix(frontend): simplify telemetry labels and validate incident dates</td><td>—</td><td>2026-11-29</td></tr>
 <tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/04706cdb785e1e08b5e4b3f80348d602c066076d">04706cd</a></td><td>chore(release): prepare frontend version 4.0.0</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-frontend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/2f75577">2f75577</a></td><td>feat(frontend): add branded PDFs and independent per-plate subscriptions</td><td>—</td><td>2026-11-30</td></tr>
 </tbody>
 </table>
 
-Los cambios se revisaron e integraron mediante los PR [#15](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/15), [#16](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/16), [#17](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/17), [#18](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/18) y [#19](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/19). El merge final de Sprint 4 en `develop` corresponde a [7b564cf](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7b564cf).
+Los cambios se revisaron e integraron mediante los PR [#15](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/15), [#16](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/16), [#17](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/17), [#18](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/18) y [#19](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/19). El merge de esos cambios en `develop` corresponde a [7b564cf](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7b564cf). El commit [2f75577](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/2f75577) es posterior y permanece en `feature/sprint4`: la comparación con `develop` registra 1 commit pendiente de integración, comprobada el 30/11/2026.
 
 **Backend Web Service**
 
@@ -1604,10 +1605,11 @@ Los cambios se revisaron e integraron mediante los PR [#15](https://github.com/1
 <tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/24b9404c7b93b037042a39c13b36434d00b145a3">24b9404</a></td><td>feat: add JWT configuration properties and implement request identity utility</td><td>—</td><td>2026-11-29</td></tr>
 <tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/55ef862e8a051f3158eff8ec8260e0d3fad091ba">55ef862</a></td><td>fix(cases): persist manual incidents and configure local MySQL</td><td>—</td><td>2026-11-29</td></tr>
 <tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/d9065dc8b8dfeb1406cbebdae5d037b8e79c1935">d9065dc</a></td><td>chore(release): prepare backend version 4.0.0</td><td>—</td><td>2026-11-29</td></tr>
+<tr><td>1ASI0729-7800-BLIP/blip-fleetproof-backend</td><td>feature/sprint4</td><td><a href="https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/f99df2e">f99df2e</a></td><td>feat(subscriptions): add per-plate plans and periodic report scheduling</td><td>—</td><td>2026-11-30</td></tr>
 </tbody>
 </table>
 
-Los cambios se integraron mediante los PR [#10](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/10), [#11](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/11) y [#12](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/12). El merge final de Sprint 4 en `develop` corresponde a [e11ce91](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/e11ce91).
+Los cambios se integraron mediante los PR [#10](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/10), [#11](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/11) y [#12](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/12). El merge de esos cambios en `develop` corresponde a [e11ce91](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/e11ce91). El commit [f99df2e](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/f99df2e) es posterior y permanece en `feature/sprint4`: la comparación con `develop` registra 1 commit pendiente de integración, comprobada el 30/11/2026.
 
 **IoT Mobile y documentación**
 
@@ -1629,6 +1631,34 @@ Los cambios se integraron mediante los PR [#10](https://github.com/1ASI0729-7800
 </table>
 
 Las ramas indicadas corresponden al historial de trabajo documentado; los mensajes, cuerpos y fechas se extraen de los commits originales. La matriz inicial conserva autor, tarea, PR y resultado de prueba.
+
+##### Evidencia gráfica de los commits finales
+
+Las capturas del 30/11/2026 registran el estado de ambas ramas después del último push. La vista de commits muestra el cambio más reciente sobre `feature/sprint4`; la comparación con `develop` confirma que ese commit todavía no se ha integrado.
+
+![Commits de feature/sprint4 en el frontend](assets/chapter-5/sprint-4/github-frontend-commits-final.jpg)
+
+**Figura.** Commits de `feature/sprint4` en el frontend: [2f75577](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/2f75577), *feat(frontend): add branded PDFs and independent per-plate subscriptions*, del 30/11/2026.
+
+![Comparación develop y feature/sprint4 del frontend](assets/chapter-5/sprint-4/github-frontend-compare-develop.jpg)
+
+**Figura.** Comparación `develop...feature/sprint4` del frontend: un commit, 14 archivos y 335 adiciones en el cambio pendiente de integración.
+
+![Commits de feature/sprint4 en el backend](assets/chapter-5/sprint-4/github-backend-commits-final.jpg)
+
+**Figura.** Commits de `feature/sprint4` en el backend: [f99df2e](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/f99df2e), *feat(subscriptions): add per-plate plans and periodic report scheduling*, del 30/11/2026.
+
+![Comparación develop y feature/sprint4 del backend](assets/chapter-5/sprint-4/github-backend-compare-develop.jpg)
+
+**Figura.** Comparación `develop...feature/sprint4` del backend: un commit, 20 archivos y 310 adiciones en el cambio pendiente de integración. GitHub indica que las ramas pueden integrarse automáticamente.
+
+![Pull requests integrados del frontend](assets/chapter-5/sprint-4/github-frontend-merged-prs.jpg)
+
+**Figura.** Pull requests integrados del frontend; el PR [#19](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/19) corresponde a la limpieza de textos de telemetría y validación de fechas de incidencia.
+
+![Pull requests integrados del backend](assets/chapter-5/sprint-4/github-backend-merged-prs.jpg)
+
+**Figura.** Pull requests integrados del backend; el PR [#12](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/12) corresponde a la corrección de incidencias manuales y configuración de MySQL local.
 
 #### 5.2.4.5 Execution Evidence for Sprint Review
 
