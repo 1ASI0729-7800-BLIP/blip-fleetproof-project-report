@@ -9,6 +9,7 @@
 | 0.4.1 | 2026-11-12 | Quintanilla Pozo, Gonzalo Samuel | Revisión transversal del README, Student Outcome, Sprint 3, conclusiones, anexos, workplan y control de calidad; alineación del estado documentado con los repositorios actuales. |
 | 0.4.2 | 2026-11-29 | Reyes Limo, Sebastian | Subsanación AV2: evidencias individuales de Sprint 1–3, capturas responsive, evidencia de MySQL Workbench y comprobación de persistencia local. |
 | 4.0.0 | 2026-11-29 | Equipo BLIP | Entrega final: Sprint 4, MySQL e IoT, auditoría audiovisual, carátula, trazabilidad, Student Outcome y retrospectiva. |
+| 4.0.1 | 2026-11-30 | Quintanilla Pozo, Gonzalo Samuel | Ampliación de la trazabilidad de commits de Sprint 4, preparación de evidencias Pulse, Contributors y Network para frontend/backend, e incorporación de fotogramas enlazados de las entrevistas de validación. |
 
 ## Subsanación documental local — 29/11/2026
 
@@ -54,5 +55,5 @@ El equipo BLIP elaborará el informe en Markdown usando GitHub como sistema de c
 | Producto | Releases requeridos |
 |---|---|
 | Landing Page | `v1.0.0`, `v2.0.0`, `v3.0.0`, `v4.0.0` |
-| Frontend Web Application | `v1.0.0`, `v2.0.0`, `v3.0.0` |
-| Web Services | `v1.0.0`, `v2.0.0` |
+| Frontend Web Application | `v1.0.0`, `v2.0.0`, `v3.0.0`, `v4.0.0` |
+| Web Services | `v1.0.0`, `v2.0.0`, `v4.0.0` |

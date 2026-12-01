@@ -1535,6 +1535,62 @@ US09 conserva la activación de suscripción semanal, mensual y anual de AV2. T2
 | IoT Mobile / T39 | Sebastian: [49f6708](https://github.com/1ASI0729-7800-BLIP/Iot-Blip/commit/49f6708) | Primer commit del repositorio independiente | Diez tests de sesión, aislamiento y ciclo de transmisión. |
 | Informe / T43 | Sebastian: [053fbc1](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/commit/053fbc1) | [Informe #39](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-project-report/pull/39) | Activos locales resueltos y evidencias diferenciadas por fecha. |
 
+##### Registro ampliado de commits integrados en Sprint 4
+
+El siguiente registro complementa la matriz de aceptación con los commits incorporados a `develop`. Los commits de merge acreditan la integración de los Pull Requests; los commits funcionales permiten rastrear cada cambio hasta su autor y repositorio.
+
+**Frontend Web Application**
+
+| Commit | Autor | Aporte verificable |
+|---|---|---|
+| [7f1a086](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7f1a086) | Gonzalo | API y diálogo para registrar actividades del flujo de incidencias. |
+| [b3d4f1b](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/b3d4f1b) | Gonzalo | Estados de telemetría e incidencias y actualización de localización. |
+| [1d2a947](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/1d2a947) | Gonzalo | Detalle de telemetría, alertas y cierre de incidencias. |
+| [a48273e](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/a48273e) | Gonzalo | Ruta independiente para el emisor de datos IoT. |
+| [8afcc89](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/8afcc89) | Gonzalo | Documentación del flujo de telemetría y de la ruta IoT. |
+| [09b2e58](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/09b2e58) | Gonzalo | Icono para ocultar contraseña. |
+| [c3092f3](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/c3092f3) | Gonzalo | Rediseño de autenticación y control para mostrar u ocultar contraseña. |
+| [6760618](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/6760618) | Gonzalo | Ajustes responsive de las vistas de autenticación. |
+| [7d35b21](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7d35b21) | Gonzalo | Mensajes localizados para el registro y la gestión de vehículos. |
+| [80603a8](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/80603a8) | Gonzalo | Mejora de alertas, incidencias, detalle de telemetría y localización. |
+| [b765099](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/b765099) | Gonzalo | Interceptor de autenticación y manejo del token en registro e inicio de sesión. |
+| [ef22b94](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/ef22b94) | Sebastian | Simplificación de etiquetas IoT y validación de fechas de incidencias. |
+| [04706cd](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/04706cd) | Sebastian | Preparación de la versión `v4.0.0` del frontend. |
+
+Los cambios se revisaron e integraron mediante los PR [#15](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/15), [#16](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/16), [#17](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/17), [#18](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/18) y [#19](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/pull/19). El merge final de Sprint 4 en `develop` corresponde a [7b564cf](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-frontend/commit/7b564cf).
+
+**Backend Web Service**
+
+| Commit | Autor | Aporte verificable |
+|---|---|---|
+| [6bd1dbe](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/6bd1dbe) | Gonzalo | Generación de alertas e incidencias desde telemetría. |
+| [eddb3e7](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/eddb3e7) | Gonzalo | Entidad y repositorio de actividades de incidencias. |
+| [cfc0762](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/cfc0762) | Gonzalo | Servicio de aplicación y controlador REST de telemetría. |
+| [71f7078](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/71f7078) | Gonzalo | Colección Postman para el flujo IoT de extremo a extremo. |
+| [c7be027](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/c7be027) | Gonzalo | Aislamiento de alertas por usuario autenticado. |
+| [6187014](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/6187014) | Gonzalo | Contrato de creación de usuario con contraseña de entrada. |
+| [4b22826](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/4b22826) | Gonzalo | Identidad de la petición aplicada a flotas. |
+| [76ef74e](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/76ef74e) | Gonzalo | Aislamiento de monitoreos por usuario. |
+| [ed6ebf2](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/ed6ebf2) | Gonzalo | Aislamiento de reportes por usuario. |
+| [a981e63](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/a981e63) | Gonzalo | Pertenencia de incidencias al usuario autenticado. |
+| [863ea9a](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/863ea9a) | Gonzalo | Contrato de inicio de sesión con contraseña. |
+| [9ec52a7](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/9ec52a7) | Gonzalo | Aislamiento de suscripciones por usuario. |
+| [e5d2725](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/e5d2725) | Gonzalo | Pertenencia y filtrado en telemetría. |
+| [0381548](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/0381548) | Gonzalo | JWT y cifrado de contraseña en el controlador de usuarios. |
+| [7e934b5](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/7e934b5) | Gonzalo | Validación del identificador de flota en vehículos. |
+| [202cddc](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/202cddc) | Gonzalo | Pertenencia de vehículos al usuario autenticado. |
+| [9df0097](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/9df0097) | Gonzalo | Ajustes de persistencia para reportes vehiculares. |
+| [d032885](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/d032885) | Gonzalo | Filtro de autenticación JWT. |
+| [fc2cdaa](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/fc2cdaa) | Gonzalo | Servicio de creación y validación de tokens JWT. |
+| [7c9a9eb](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/7c9a9eb) | Gonzalo | Esquema Bearer JWT en OpenAPI/Swagger. |
+| [98ff148](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/98ff148) | Gonzalo | Servicio para cifrar y verificar contraseñas. |
+| [ed891a7](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/ed891a7) | Gonzalo | Pruebas automatizadas del servicio de contraseñas. |
+| [24b9404](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/24b9404) | Gonzalo | Configuración JWT e identidad de la petición. |
+| [55ef862](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/55ef862) | Sebastian | Corrección de incidencias manuales y configuración local MySQL. |
+| [d9065dc](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/d9065dc) | Sebastian | Preparación de la versión `v4.0.0` del backend. |
+
+Los cambios se integraron mediante los PR [#10](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/10), [#11](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/11) y [#12](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/pull/12). El merge final de Sprint 4 en `develop` corresponde a [e11ce91](https://github.com/1ASI0729-7800-BLIP/blip-fleetproof-backend/commit/e11ce91).
+
 #### 5.2.4.5 Execution Evidence for Sprint Review
 
 La batería de QA comprende 17 comprobaciones HTTP en el entorno inicial H2 y 14 comprobaciones repetidas sobre MySQL blip. Los IDs de incidencias 1 y 2 permanecieron después de reiniciar Spring Boot. Las pruebas de acceso entre cuentas obtuvieron 403. El Anexo I conserva resultados saneados y capturas de Workbench, incidencias, landing y panel IoT. H2 se usa en tests automatizados y ya no es el motor de ejecución local.
@@ -1570,6 +1626,48 @@ Las capturas de GitHub muestran la publicación, tag y commit de frontend/backen
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
 La evidencia individual distingue autoría, responsabilidad de módulo y ejecución de integración. Los PR #12, #19 y #39 permiten revisar los cambios antes de integrarlos. Los cinco integrantes mantienen responsabilidad por sus módulos; no se confunde la cantidad de commits con esfuerzo o calificación. Las calificaciones del Performance son asignadas por el Team Leader.
+
+##### Frontend Web Application
+
+###### Pulse
+
+> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Pulse del repositorio `blip-fleetproof-frontend` correspondiente al Sprint 4. Nombre sugerido: `assets/chapter-5/sprint-4/insights/frontend-pulse.png`.
+
+**Figura pendiente.** Pulse del Frontend Web Application durante Sprint 4. La captura debe mostrar el período consultado y la actividad integrada.
+
+###### Contributors
+
+> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Contributors del repositorio `blip-fleetproof-frontend`. Nombre sugerido: `assets/chapter-5/sprint-4/insights/frontend-contributors.png`.
+
+**Figura pendiente.** Contributors del Frontend Web Application durante Sprint 4. La captura permitirá contrastar autores, commits y período de actividad.
+
+###### Network graph
+
+> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Network del repositorio `blip-fleetproof-frontend`. Nombre sugerido: `assets/chapter-5/sprint-4/insights/frontend-network.png`.
+
+**Figura pendiente.** Network graph del Frontend Web Application, con la rama `feature/sprint4` y su integración a `develop`.
+
+##### Backend Web Service
+
+###### Pulse
+
+> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Pulse del repositorio `blip-fleetproof-backend` correspondiente al Sprint 4. Nombre sugerido: `assets/chapter-5/sprint-4/insights/backend-pulse.png`.
+
+**Figura pendiente.** Pulse del Backend Web Service durante Sprint 4. La captura debe mostrar el período consultado y la actividad integrada.
+
+###### Contributors
+
+> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Contributors del repositorio `blip-fleetproof-backend`. Nombre sugerido: `assets/chapter-5/sprint-4/insights/backend-contributors.png`.
+
+**Figura pendiente.** Contributors del Backend Web Service durante Sprint 4. La captura permitirá contrastar autores, commits y período de actividad.
+
+###### Network graph
+
+> **Espacio reservado para evidencia.** Insertar aquí la captura de GitHub Insights → Network del repositorio `blip-fleetproof-backend`. Nombre sugerido: `assets/chapter-5/sprint-4/insights/backend-network.png`.
+
+**Figura pendiente.** Network graph del Backend Web Service, con la rama `feature/sprint4` y su integración a `develop`.
+
+Cuando se incorporen las seis capturas, cada una debe conservar el repositorio, la fecha de consulta y el rango temporal visibles. Estas evidencias complementarán la trazabilidad por commit y Pull Request registrada en 5.2.4.4; no se interpretarán como una medición directa del esfuerzo individual.
 
 #### 5.2.4.9 Sprint Retrospective
 
@@ -1612,6 +1710,12 @@ El 11 de noviembre de 2026 se realizaron dos sesiones moderadas. Sebastian Reyes
 
 #### Entrevista 1. Cristhian Amaya
 
+[![Fotograma de la validación moderada con Cristhian Amaya](assets/chapter-5/sprint-4/validation/validation-cristhian-amaya.jpg)](https://drive.google.com/file/d/1CtNP9LyLidYjLD7K_gaAsz1zfq1H0Lq8/view?usp=sharing)
+
+**Figura 5.39.** Fotograma de la sesión remota moderada con Cristhian Amaya. La imagen enlaza la grabación completa utilizada como evidencia de validación.
+
+Fuente — [Grabación de la entrevista](https://drive.google.com/file/d/1CtNP9LyLidYjLD7K_gaAsz1zfq1H0Lq8/view?usp=sharing), 11/11/2026, duración 3 min 50 s.
+
 El moderador inició sesión y mostró la consulta por placa, el reporte `ABC-123` en su versión 3, las fuentes y hallazgos, y los planes de monitoreo individual.
 
 | Minuto | Observación | Implicación para el producto |
@@ -1622,6 +1726,12 @@ El moderador inició sesión y mostró la consulta por placa, el reporte `ABC-12
 | 03:24–03:41 | Dijo que usaría el producto para evaluar una compra y para monitorear su vehículo. | Priorizar alertas comprensibles y oportunas para cambios posteriores a la consulta. El comentario expresa intención de uso. |
 
 #### Entrevista 2. Roxana Limo
+
+[![Fotograma de la validación moderada con Roxana Limo](assets/chapter-5/sprint-4/validation/validation-roxana-limo.jpg)](https://drive.google.com/file/d/1rnyaSSVS_42uR4PmsGFv6SOQrKGxjh5N/view?usp=sharing)
+
+**Figura 5.40.** Fotograma de la sesión remota moderada con Roxana Limo. La imagen enlaza la grabación completa utilizada como evidencia de validación.
+
+Fuente — [Grabación de la entrevista](https://drive.google.com/file/d/1rnyaSSVS_42uR4PmsGFv6SOQrKGxjh5N/view?usp=sharing), 11/11/2026, duración 4 min 09 s.
 
 El moderador mostró el inicio con reportes recientes, el detalle del reporte `ABC-123`, la vista de Flota y la activación simulada de una suscripción mediante QR. Se mostró un plan individual, aunque el escenario correspondía al segmento empresarial.
 
